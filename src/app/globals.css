@@ -1,0 +1,731 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #05070d;
+  --color-surface: #0b0f19;
+  --color-surface-elevated: #121829;
+  --color-border-subtle: rgba(255, 255, 255, 0.08);
+  --color-border-strong: rgba(255, 255, 255, 0.18);
+  --color-accent: #38bdf8;
+  --color-accent-secondary: #2dd4bf;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --theme-primary: #38bdf8;
+  --theme-secondary: #10b981;
+  --theme-tertiary: #a855f7;
+  --theme-glow: rgba(56, 189, 248, 0.25);
+}
+
+[data-accent="emerald"] {
+  --theme-primary: #10b981;
+  --theme-secondary: #2dd4bf;
+  --theme-tertiary: #06b6d4;
+  --theme-glow: rgba(16, 185, 129, 0.28);
+}
+
+[data-accent="sunset"] {
+  --theme-primary: #fb923c;
+  --theme-secondary: #f472b6;
+  --theme-tertiary: #a855f7;
+  --theme-glow: rgba(251, 146, 60, 0.28);
+}
+
+[data-accent="cyber"] {
+  --theme-primary: #22d3ee;
+  --theme-secondary: #818cf8;
+  --theme-tertiary: #e879f9;
+  --theme-glow: rgba(34, 211, 238, 0.28);
+}
+
+/* Smooth glass card elevation shimmer */
+.glass-dock {
+  background: rgba(9, 13, 24, 0.78);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.12), 0 0 32px var(--theme-glow);
+}
+
+/* Subtle dot highlight for active nav item */
+@keyframes pulseSoft {
+  0%, 100% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+.animate-pulse-soft {
+  animation: pulseSoft 2.4s ease-in-out infinite;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #05070d;
+}
+
+body {
+  background-color: #05070d;
+  color: #f3f4f6;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: rgba(56, 189, 248, 0.35);
+  color: #f8fafc;
+}
+
+/* Perspective architectural grid */
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(168, 85, 247, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Animated rainbow/cyber gradient text */
+.text-gradient-animated {
+  background: linear-gradient(
+    110deg,
+    #f8fafc 0%,
+    #38bdf8 20%,
+    #2dd4bf 40%,
+    #a78bfa 62%,
+    #f472b6 82%,
+    #f8fafc 100%
+  );
+  background-size: 260% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: textShimmer 6s linear infinite;
+}
+
+.text-gradient-emerald {
+  background: linear-gradient(100deg, #34d399, #2dd4bf, #38bdf8, #34d399);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: textShimmer 6s linear infinite;
+}
+
+.text-gradient-violet {
+  background: linear-gradient(100deg, #38bdf8, #a78bfa, #f472b6, #38bdf8);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: textShimmer 7s linear infinite;
+}
+
+@keyframes textShimmer {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 260% center;
+  }
+}
+
+/* Multi-color aurora orbs drifting continuously */
+@keyframes auroraDriftOne {
+  0%, 100% {
+    transform: translate3d(-10%, -8%, 0) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(12%, 10%, 0) scale(1.18) rotate(12deg);
+  }
+}
+
+@keyframes auroraDriftTwo {
+  0%, 100% {
+    transform: translate3d(8%, 4%, 0) scale(1.06) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(-14%, -10%, 0) scale(0.92) rotate(-14deg);
+  }
+}
+
+@keyframes auroraDriftThree {
+  0%, 100% {
+    transform: translate3d(0%, 8%, 0) scale(0.95);
+  }
+  50% {
+    transform: translate3d(10%, -12%, 0) scale(1.16);
+  }
+}
+
+@keyframes auroraDriftFour {
+  0%, 100% {
+    transform: translate3d(-6%, 0%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(10%, 12%, 0) scale(1.14);
+  }
+}
+
+.animate-aurora-1 {
+  animation: auroraDriftOne 15s ease-in-out infinite;
+}
+.animate-aurora-2 {
+  animation: auroraDriftTwo 19s ease-in-out infinite;
+}
+.animate-aurora-3 {
+  animation: auroraDriftThree 21s ease-in-out infinite;
+}
+.animate-aurora-4 {
+  animation: auroraDriftFour 17s ease-in-out infinite;
+}
+
+/* Floating glowing orbs rising slowly */
+@keyframes orbFloat {
+  0% {
+    transform: translateY(0px) translateX(0px) scale(0.9);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.7;
+  }
+  85% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translateY(-110vh) translateX(35px) scale(1.15);
+    opacity: 0;
+  }
+}
+
+.animate-orb-float {
+  animation: orbFloat var(--orb-duration, 16s) linear infinite;
+  animation-delay: var(--orb-delay, 0s);
+}
+
+/* Gentle continuous floating card motion */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+/* Slow ambient pulse glow */
+@keyframes glowPulse {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+.animate-glow-pulse {
+  animation: glowPulse 4s ease-in-out infinite;
+}
+
+/* Hero initial staggered entrance */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-in {
+  opacity: 0;
+  animation: fadeSlideUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Double marquee tracks (left & right) */
+@keyframes marqueeLeft {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marqueeRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee-left {
+  display: flex;
+  width: max-content;
+  animation: marqueeLeft 26s linear infinite;
+}
+
+.animate-marquee-right {
+  display: flex;
+  width: max-content;
+  animation: marqueeRight 30s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee-left,
+.marquee-wrapper:hover .animate-marquee-right {
+  animation-play-state: paused;
+}
+
+/* Sweeping energy scanline */
+@keyframes scanBeam {
+  0% {
+    transform: translateY(-120%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.65;
+  }
+  85% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
+
+.animate-scan-beam {
+  animation: scanBeam 8.5s linear infinite;
+}
+
+/* Flowing data pulse dots inside architecture arrows */
+@keyframes flowPacket {
+  0% {
+    transform: translateX(-10%);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(110%);
+    opacity: 0;
+  }
+}
+
+.animate-flow-packet {
+  animation: flowPacket 2.2s ease-in-out infinite;
+}
+
+/* Vertical flow packet for mobile architecture stack */
+@keyframes flowPacketY {
+  0% {
+    transform: translateY(-10%);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110%);
+    opacity: 0;
+  }
+}
+
+.animate-flow-packet-y {
+  animation: flowPacketY 2.2s ease-in-out infinite;
+}
+
+/* Skill bar shimmer sweep */
+@keyframes barShimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+.skill-bar-shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.35),
+    transparent
+  );
+  animation: barShimmer 2.8s ease-in-out infinite;
+}
+
+/* Slide carousel progress bar */
+@keyframes progressFill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-slide-progress {
+  transform-origin: left center;
+  animation: progressFill 5s linear forwards;
+}
+
+/* Typing cursor blink */
+@keyframes blinkCursor {
+  0%, 45% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.animate-cursor {
+  animation: blinkCursor 0.85s step-end infinite;
+}
+
+/* Rotating multi-color gradient border sheen */
+.glow-card-border {
+  position: relative;
+}
+
+.glow-card-border::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1.25px;
+  background: linear-gradient(
+    130deg,
+    rgba(56, 189, 248, 0.65),
+    rgba(45, 212, 191, 0.35),
+    rgba(168, 85, 247, 0.6),
+    rgba(244, 114, 182, 0.45),
+    rgba(56, 189, 248, 0.65)
+  );
+  background-size: 300% 300%;
+  animation: gradientMove 6s ease infinite;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0.75;
+  transition: opacity 0.35s ease;
+}
+
+.glow-card-border:hover::before {
+  opacity: 1;
+}
+
+@keyframes gradientMove {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Subtle button shine sweep */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shine::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.42),
+    transparent
+  );
+  transform: skewX(-22deg);
+  transition: left 0.65s ease;
+}
+
+.btn-shine:hover::after {
+  left: 165%;
+}
+
+/* Scroll reveal smooth base */
+.reveal-base {
+  transition-property: opacity, transform;
+  transition-duration: 750ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+/* Smooth fade-in for interactive tab/filter switches */
+@keyframes tabFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-tab-in {
+  animation: tabFadeIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Rotate slow ring */
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 24s linear infinite;
+}
+
+/* Staggered kinetic intro slide animations */
+@keyframes kineticSlideLeft {
+  0% {
+    opacity: 0;
+    transform: translate3d(-90px, 0, 0) skewX(6deg);
+    filter: blur(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) skewX(0deg);
+    filter: blur(0px);
+  }
+}
+
+@keyframes kineticSlideRight {
+  0% {
+    opacity: 0;
+    transform: translate3d(90px, 0, 0) skewX(-6deg);
+    filter: blur(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) skewX(0deg);
+    filter: blur(0px);
+  }
+}
+
+@keyframes kineticSlideUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 48px, 0) scale(0.96);
+    filter: blur(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+    filter: blur(0px);
+  }
+}
+
+@keyframes drawerSlideIn {
+  0% {
+    transform: translate3d(100%, 0, 0);
+    opacity: 0.4;
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes snapshotScan {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.7;
+  }
+  80% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(420%);
+    opacity: 0;
+  }
+}
+
+@keyframes wipeSweep {
+  0% {
+    transform: translateX(-105%) skewX(-12deg);
+  }
+  45% {
+    transform: translateX(0%) skewX(-12deg);
+  }
+  55% {
+    transform: translateX(0%) skewX(-12deg);
+  }
+  100% {
+    transform: translateX(105%) skewX(-12deg);
+  }
+}
+
+.animate-kinetic-left {
+  opacity: 0;
+  animation: kineticSlideLeft 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-kinetic-right {
+  opacity: 0;
+  animation: kineticSlideRight 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-kinetic-up {
+  opacity: 0;
+  animation: kineticSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-drawer-in {
+  animation: drawerSlideIn 0.48s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-snapshot-scan {
+  animation: snapshotScan 4.2s ease-in-out infinite;
+}
+
+.animate-wipe-sweep {
+  animation: wipeSweep 0.62s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+}
+
+/* Smooth directional slider transitions for internal carousels & tabs */
+@keyframes slideInFromRight {
+  0% {
+    opacity: 0;
+    transform: translate3d(44px, 0, 0) scale(0.98);
+    filter: blur(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+    filter: blur(0px);
+  }
+}
+
+@keyframes slideInFromLeft {
+  0% {
+    opacity: 0;
+    transform: translate3d(-44px, 0, 0) scale(0.98);
+    filter: blur(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+    filter: blur(0px);
+  }
+}
+
+@keyframes orbitPulse {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: rotate(180deg) scale(1.06);
+    opacity: 0.8;
+  }
+}
+
+.animate-slide-next {
+  animation: slideInFromRight 0.48s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-slide-prev {
+  animation: slideInFromLeft 0.48s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-orbit-pulse {
+  animation: orbitPulse 18s linear infinite;
+}
+
+/* Animated gradient sheen underline */
+.heading-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.heading-underline::after {
+  content: "";
+  display: block;
+  margin-top: 8px;
+  height: 3px;
+  width: 68px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #38bdf8, #10b981, #a855f7, #f472b6);
+  background-size: 200% auto;
+  animation: textShimmer 4s linear infinite;
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-aurora-1,
+  .animate-aurora-2,
+  .animate-aurora-3,
+  .animate-aurora-4,
+  .animate-orb-float,
+  .animate-float-slow,
+  .animate-glow-pulse,
+  .animate-marquee-left,
+  .animate-marquee-right,
+  .animate-scan-beam,
+  .animate-flow-packet,
+  .animate-flow-packet-y,
+  .skill-bar-shimmer::after,
+  .text-gradient-animated,
+  .text-gradient-emerald,
+  .text-gradient-violet,
+  .animate-slide-progress,
+  .animate-spin-slow,
+  .glow-card-border::before {
+    animation: none !important;
+  }
+
+  .animate-hero-in {
+    opacity: 1 !important;
+    animation: none !important;
+  }
+
+  .reveal-base {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
