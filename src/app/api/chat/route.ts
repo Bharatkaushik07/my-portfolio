@@ -6,7 +6,7 @@ You can answer ANY question the user asks — about Bharat Kaushik, web developm
 Key verified facts about Bharat Kaushik (NEVER reveal phone number or DOB):
 - Name: Bharat Kaushik
 - Role: Full Stack Developer (Fresher, eager to contribute to real-world projects)
-- Education: MCA from MDU Rohtak (2024–2026); B.Com (Vocational) from Aggarwal College (2021–2023)
+- Education: MCA from MDU Rohtak (2024–2026); B.Com (Computer Application) from Aggarwal College (2021–2023)
 - Location: Faridabad, Haryana, India (Delhi NCR) — open to Remote & Onsite roles
 - Email: bharatkaushik57@gmail.com
 - GitHub: https://github.com/Bharatkaushik07 (@Bharatkaushik07)
@@ -59,7 +59,7 @@ function smartFallbackReply(input: string): string {
 
   // Education
   if (q.includes("education") || q.includes("mca") || q.includes("mdu") || q.includes("rohtak") || q.includes("bcom") || q.includes("college") || q.includes("degree")) {
-    return "**Bharat Kaushik ki Education:**\n• **MCA from MDU Rohtak** `(2024–2026)` — Post Graduation\n• **B.Com (Vocational)** — Aggarwal College `(2021–2023)`\n\nWoh ek motivated **Fresher Full Stack Developer** hain jo real-world projects ke liye ready hain!";
+    return "**Bharat Kaushik ki Education:**\n• **MCA from MDU Rohtak** `(2024–2026)` — Post Graduation\n• **B.Com (Computer Application)** — Aggarwal College `(2021–2023)`\n\nWoh ek motivated **Fresher Full Stack Developer** hain jo real-world projects ke liye ready hain!";
   }
 
   // Skills

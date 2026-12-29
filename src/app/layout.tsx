@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: "%s | Bharat Kaushik",
   },
   description:
-    "Official portfolio of Bharat Kaushik — Full Stack Developer (MCA from MDU Rohtak) based in Faridabad, Haryana. Skilled in HTML5, CSS3, JavaScript (ES6+), React.js, Next.js, Vite, Redux Toolkit, Tailwind CSS, GSAP, Python, FastAPI, REST APIs, JWT, SQLite, Google OAuth 2.0, Google Gemini AI, SEO, and Canva.",
+    "Official portfolio of Bharat Kaushik — Full Stack Developer (MCA from MDU Rohtak). Skilled in HTML5, CSS3, JavaScript (ES6+), React.js, Next.js, Vite, Redux Toolkit, Tailwind CSS, GSAP, Python, FastAPI, REST APIs, JWT, SQLite, Google OAuth 2.0, Google Gemini AI, SEO, and Canva.",
   keywords: [
     "Bharat Kaushik",
     "Bharat Kaushik portfolio",

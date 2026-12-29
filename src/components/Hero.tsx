@@ -345,7 +345,7 @@ export function Hero() {
         aria-hidden="true"
       />
 
-      <div className="relative mx-auto max-w-6xl px-6 sm:px-8">
+      <div className="relative mx-auto max-w-6xl px-4 sm:px-8">
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-7">
             <div
@@ -360,7 +360,7 @@ export function Hero() {
             </div>
 
             <h1
-              className="animate-hero-in text-4xl font-extrabold tracking-tight sm:text-6xl sm:leading-[1.06] lg:text-[4.2rem]"
+              className="animate-hero-in text-[2.35rem] font-extrabold tracking-tight sm:text-6xl sm:leading-[1.06] lg:text-[4.2rem]"
               style={{ animationDelay: "130ms" }}
             >
               <span className="text-gradient-animated">{PROFILE.name}</span>
@@ -449,33 +449,33 @@ export function Hero() {
             </div>
 
             <div
-              className="animate-hero-in mt-8 flex flex-wrap items-center gap-3 border-t border-white/10 pt-6"
+              className="animate-hero-in mt-8 flex flex-wrap items-center gap-2.5 border-t border-white/10 pt-6 sm:gap-3"
               style={{ animationDelay: "490ms" }}
             >
               <a
                 href={PROFILE.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-lg border border-sky-400/30 bg-sky-500/10 px-3.5 py-2 text-xs font-semibold text-sky-200 backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-300/60 hover:bg-sky-500/20"
+                className="inline-flex items-center gap-2 rounded-lg border border-sky-400/30 bg-sky-500/10 px-3 py-2 text-xs font-semibold text-sky-200 backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-300/60 hover:bg-sky-500/20 sm:px-3.5"
               >
-                <GithubIcon className="h-4 w-4" />
+                <GithubIcon className="h-4 w-4 shrink-0" />
                 <span>{PROFILE.githubHandle}</span>
               </a>
               <a
                 href={PROFILE.linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-lg border border-violet-400/30 bg-violet-500/10 px-3.5 py-2 text-xs font-semibold text-violet-200 backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:border-violet-300/60 hover:bg-violet-500/20"
+                className="inline-flex items-center gap-2 rounded-lg border border-violet-400/30 bg-violet-500/10 px-3 py-2 text-xs font-semibold text-violet-200 backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:border-violet-300/60 hover:bg-violet-500/20 sm:px-3.5"
               >
-                <LinkedinIcon className="h-4 w-4" />
+                <LinkedinIcon className="h-4 w-4 shrink-0" />
                 <span>LinkedIn</span>
               </a>
               <a
                 href={`mailto:${PROFILE.email}`}
-                className="inline-flex items-center gap-2 rounded-lg border border-emerald-400/30 bg-emerald-500/10 px-3.5 py-2 text-xs font-semibold text-emerald-200 backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:border-emerald-300/60 hover:bg-emerald-500/20"
+                className="inline-flex max-w-full items-center gap-2 rounded-lg border border-emerald-400/30 bg-emerald-500/10 px-3 py-2 text-xs font-semibold text-emerald-200 backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:border-emerald-300/60 hover:bg-emerald-500/20 sm:px-3.5"
               >
-                <Mail className="h-4 w-4" />
-                <span>{PROFILE.email}</span>
+                <Mail className="h-4 w-4 shrink-0" />
+                <span className="truncate">{PROFILE.email}</span>
               </a>
             </div>
           </div>

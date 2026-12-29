@@ -72,7 +72,7 @@ export const PROFILE = {
     "MCA from MDU Rohtak (2024–2026)",
   ],
   shortBio:
-    "MCA from MDU Rohtak (2024–2026) based in Faridabad, Haryana. Full Stack Developer building responsive HTML5, CSS3, React.js, Next.js & GSAP interfaces powered by Python, FastAPI, REST APIs, JWT, SQLite, Google OAuth 2.0, and Google Gemini AI.",
+    "MCA from MDU Rohtak (2024–2026). Full Stack Developer building responsive HTML5, CSS3, React.js, Next.js & GSAP interfaces powered by Python, FastAPI, REST APIs, JWT, SQLite, Google OAuth 2.0, and Google Gemini AI.",
   location: "Faridabad, Haryana, India",
   education: "MCA from MDU Rohtak",
   university: "Maharshi Dayanand University (MDU), Rohtak",
@@ -94,7 +94,7 @@ export const HERO_STATS = [
 
 export const ABOUT_HIGHLIGHTS = [
   { label: "Post Graduation", value: "MCA from MDU Rohtak (2024–2026)", color: "text-sky-300" },
-  { label: "Graduation", value: "B.Com (Vocational) · (2021–2023)", color: "text-amber-200" },
+  { label: "Graduation", value: "B.Com (Computer Application) · (2021–2023)", color: "text-amber-200" },
   { label: "Experience", value: "Fresher · Ready for Real-World Projects", color: "text-emerald-300" },
   { label: "Location", value: "Faridabad, Haryana, India", color: "text-cyan-300" },
   { label: "Frontend", value: "HTML5 · CSS3 · JS · React · Next.js · GSAP", color: "text-sky-200" },
@@ -106,10 +106,10 @@ export const ABOUT_HIGHLIGHTS = [
 export const JOURNEY_TIMELINE = [
   {
     period: "2021 – 2023 · Graduation",
-    title: "B.Com (Vocational)",
+    title: "B.Com (Computer Application)",
     subtitle: "Aggarwal College",
     description:
-      "Completed undergraduate studies with a vocational focus while building discipline, analytical thinking, and curiosity for computers and modern web development.",
+      "Completed undergraduate studies in Computer Application, building strong foundations in computing, programming basics, and modern web development.",
     accent: "from-amber-300 to-orange-400",
     dot: "bg-amber-400 shadow-[0_0_16px_rgba(251,191,36,0.85)]",
   },

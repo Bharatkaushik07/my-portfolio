@@ -141,7 +141,7 @@ export function IntroCurtain({ replayKey = 0 }: { replayKey?: number }) {
         {/* 2. BHARAT KAUSHIK slides in sharply from LEFT */}
         <div className="overflow-hidden py-1">
           <h1
-            className="animate-kinetic-left text-4xl font-extrabold tracking-tight sm:text-6xl md:text-7xl"
+            className="animate-kinetic-left text-3xl font-extrabold tracking-tight sm:text-6xl md:text-7xl"
             style={{ animationDelay: "380ms" }}
           >
             <span className="text-gradient-animated">Bharat Kaushik</span>
@@ -151,7 +151,7 @@ export function IntroCurtain({ replayKey = 0 }: { replayKey?: number }) {
         {/* 3. FULL STACK DEVELOPER slides in sharply from RIGHT */}
         <div className="mt-4 overflow-hidden py-1">
           <div
-            className="animate-kinetic-right inline-flex items-center gap-2.5 rounded-full border border-emerald-400/45 bg-gradient-to-r from-sky-500/20 via-emerald-500/20 to-violet-500/20 px-5 py-2 font-mono text-xs font-bold uppercase tracking-[0.22em] text-emerald-200 shadow-[0_0_28px_rgba(16,185,129,0.28)] sm:text-sm"
+            className="animate-kinetic-right inline-flex items-center gap-2 rounded-full border border-emerald-400/45 bg-gradient-to-r from-sky-500/20 via-emerald-500/20 to-violet-500/20 px-4 py-2 font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-emerald-200 shadow-[0_0_28px_rgba(16,185,129,0.28)] sm:gap-2.5 sm:px-5 sm:text-sm sm:tracking-[0.22em]"
             style={{ animationDelay: "820ms" }}
           >
             <Code2 className="h-4 w-4 text-sky-300" />

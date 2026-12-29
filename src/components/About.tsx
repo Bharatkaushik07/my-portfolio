@@ -111,7 +111,7 @@ function AnimatedDeveloperSnapshot() {
               <div
                 key={item.label}
                 onMouseEnter={() => setActiveIdx(idx)}
-                className={`group flex items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 transition-all duration-500 ${
+                className={`group flex flex-col gap-1 rounded-xl border px-3.5 py-2.5 transition-all duration-500 sm:flex-row sm:items-center sm:justify-between sm:gap-3 ${
                   isActive
                     ? "translate-x-1 border-sky-400/45 bg-gradient-to-r from-sky-500/15 via-violet-500/10 to-emerald-500/10 shadow-[0_0_24px_rgba(56,189,248,0.16)]"
                     : "border-white/[0.05] bg-white/[0.015] hover:border-white/15"
@@ -130,7 +130,7 @@ function AnimatedDeveloperSnapshot() {
                   {item.label}
                 </dt>
                 <dd
-                  className={`text-right text-xs font-semibold transition-colors sm:text-[13px] ${
+                  className={`text-left text-xs font-semibold transition-colors sm:text-right sm:text-[13px] ${
                     isActive ? item.color : "text-zinc-200"
                   }`}
                 >
@@ -285,10 +285,10 @@ export function About() {
               <span className="font-bold text-white">{PROFILE.name}</span> — an{" "}
               <span className="font-semibold text-sky-300">
                 MCA from MDU Rohtak (2024–2026)
-              </span>{" "}
-              based in Faridabad, Haryana. I also hold a{" "}
+              </span>
+              . I also hold a{" "}
               <span className="font-semibold text-amber-200">
-                B.Com (Vocational)
+                B.Com (Computer Application)
               </span>{" "}
               degree from Aggarwal College (2021–2023).
             </p>

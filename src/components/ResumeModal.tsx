@@ -139,7 +139,7 @@ export function ResumeModal({
                   </div>
                   <div className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
                     <p className="text-sm font-bold text-white">
-                      B.Com (Vocational)
+                      B.Com (Computer Application)
                     </p>
                     <p className="text-xs text-zinc-400">
                       Aggarwal College (2021–2023)
