@@ -81,7 +81,7 @@ export function Contact() {
           </h2>
           <p className="max-w-xl text-base leading-relaxed text-zinc-300">
             Fresher Full Stack Developer eager to contribute to real-world
-            projects using React.js, Redux Toolkit, Python, FastAPI, SQLite,
+            projects using React.js, Redux Toolkit, Python, FastAPI, SQL, PostgreSQL,
             and REST APIs. Reach out directly via email or send a message below.
           </p>
         </Reveal>

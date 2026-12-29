@@ -14,7 +14,7 @@ const PANELS = [
 const BOOT_MESSAGES = [
   "Initializing Frontend · React.js & Next.js...",
   "Loading Redux Toolkit & Tailwind CSS...",
-  "Starting Python · FastAPI & SQLite API...",
+  "Starting Python · FastAPI & PostgreSQL API...",
   "Ready — Welcome to Bharat Kaushik's Portfolio!",
 ];
 

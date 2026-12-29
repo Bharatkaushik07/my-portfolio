@@ -81,7 +81,7 @@ const ENDPOINTS: EndpointDef[] = [
       project: "MedCore - Smart Hospital Management System",
       ai_engine: "Google Gemini AI + Text-to-Speech",
       auth: "Google OAuth 2.0 + RBAC",
-      database: "SQLite",
+      databases: ["SQL", "PostgreSQL"],
       modules: PROJECTS[0].modules.map((m) => m.name),
     },
   },

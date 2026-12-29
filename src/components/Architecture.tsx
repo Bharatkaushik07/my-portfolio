@@ -50,7 +50,7 @@ const TIERS = [
     color: "text-violet-200 border-violet-400/45 bg-violet-500/20 shadow-[0_0_20px_rgba(168,85,247,0.3)]",
     cardStyle:
       "border-violet-400/35 hover:border-fuchsia-300/70 hover:shadow-[0_18px_48px_rgba(168,85,247,0.25)]",
-    items: ["SQLite Relational DB", "RBAC & Access Control", "SEO · Canva · Git/GitHub"],
+    items: ["SQL & PostgreSQL", "RBAC & Access Control", "SEO · Canva · Git/GitHub"],
     pillClass: "border-violet-400/35 bg-violet-500/15 text-violet-100",
   },
 ];
@@ -104,7 +104,7 @@ export function Architecture() {
             UIs to{" "}
             <span className="font-semibold text-emerald-300">Python &amp; FastAPI</span>{" "}
             REST APIs backed by{" "}
-            <span className="font-semibold text-fuchsia-300">SQLite</span>.
+            <span className="font-semibold text-fuchsia-300">SQL &amp; PostgreSQL</span>.
           </p>
         </Reveal>
 

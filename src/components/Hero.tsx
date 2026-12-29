@@ -68,7 +68,7 @@ async def get_profile():
         "name": "Bharat Kaushik",
         "education": "MCA from MDU Rohtak",
         "backend": ["Python", "FastAPI", "JWT"],
-        "database": "SQLite",
+        "database": ["SQL", "PostgreSQL"],
         "ai": "Google Gemini AI + OAuth 2.0"
     }`,
   },
@@ -80,7 +80,7 @@ async def get_profile():
   "frontend": ["HTML5", "CSS3", "JS", "React.js",
                "Next.js", "GSAP", "Redux Toolkit"],
   "backend":  ["Python", "FastAPI", "JWT", "REST"],
-  "database": ["SQLite"],
+  "database": ["SQL", "PostgreSQL"],
   "tools":    ["SEO", "Canva", "Git/GitHub",
                "OAuth 2.0", "Gemini AI"],
   "status":   "Fresher · Ready to Contribute"
@@ -92,7 +92,7 @@ const SERVER_LOGS = [
   { text: "VITE v5 ready · React.js + Redux Toolkit ✓", color: "text-sky-300" },
   { text: "INFO: FastAPI running on http://0.0.0.0:8000", color: "text-emerald-300" },
   { text: "GET /api/developer → 200 OK · 8ms", color: "text-cyan-300" },
-  { text: "DB: SQLite database connected ✓", color: "text-violet-300" },
+  { text: "DB: SQL & PostgreSQL connected ✓", color: "text-violet-300" },
   { text: "AUTH: Google OAuth 2.0 + Gemini AI ready", color: "text-pink-300" },
 ];
 
@@ -398,7 +398,7 @@ export function Hero() {
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-lg border border-fuchsia-400/35 bg-fuchsia-500/15 px-3 py-1.5 text-fuchsia-200 shadow-[0_0_18px_rgba(217,70,239,0.16)]">
                 <Layers className="h-4 w-4 text-fuchsia-300" />
-                React.js · FastAPI · SQLite
+                React.js · FastAPI · PostgreSQL
               </span>
             </div>
 

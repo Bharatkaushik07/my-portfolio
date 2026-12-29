@@ -309,7 +309,7 @@ export function About() {
               </span>{" "}
               with <span className="text-white">Python &amp; FastAPI</span>,
               managing structured data in{" "}
-              <span className="font-semibold text-violet-300">SQLite</span>, and
+              <span className="font-semibold text-violet-300">SQL &amp; PostgreSQL</span>, and
               plugging in{" "}
               <span className="font-semibold text-fuchsia-300">
                 SEO, Canva, Google OAuth 2.0 &amp; Google Gemini AI

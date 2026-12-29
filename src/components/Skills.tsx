@@ -143,7 +143,7 @@ const SPOTLIGHT_SKILLS: {
   { name: "Redux Toolkit", layer: "Frontend State", detail: "Predictable global state slices powering multi-page calculators & dynamic flows.", level: 85, gradient: "from-violet-400 via-purple-400 to-fuchsia-400", badge: "border-violet-400/45 bg-violet-500/15 text-violet-200" },
   { name: "GSAP", layer: "Frontend Motion", detail: "ScrollTrigger, smooth timelines & 60fps UI transitions across web apps.", level: 82, gradient: "from-emerald-400 via-teal-300 to-sky-400", badge: "border-emerald-400/45 bg-emerald-500/15 text-emerald-200" },
   { name: "Python, FastAPI & JWT", layer: "Backend & Auth", detail: "High-speed REST APIs secured with JWT bearer tokens, RBAC & AI routes.", level: 89, gradient: "from-emerald-400 via-green-300 to-teal-400", badge: "border-emerald-400/45 bg-emerald-500/15 text-emerald-200" },
-  { name: "SQLite", layer: "Database", detail: "Structured relational tables & CRUD workflows for patient, lab, billing & auth records.", level: 86, gradient: "from-fuchsia-400 via-violet-400 to-sky-400", badge: "border-fuchsia-400/45 bg-fuchsia-500/15 text-fuchsia-200" },
+  { name: "SQL & PostgreSQL", layer: "Database", detail: "Structured relational tables, joins & production queries for patient, lab & auth records.", level: 88, gradient: "from-fuchsia-400 via-violet-400 to-sky-400", badge: "border-fuchsia-400/45 bg-fuchsia-500/15 text-fuchsia-200" },
   { name: "SEO, Canva & Gemini AI", layer: "Growth & AI", detail: "On-page SEO (sitemap/JSON-LD), Canva graphics, Google Gemini AI & OAuth 2.0.", level: 87, gradient: "from-amber-300 via-pink-400 to-violet-400", badge: "border-amber-400/45 bg-amber-500/15 text-amber-200" },
 ];
 

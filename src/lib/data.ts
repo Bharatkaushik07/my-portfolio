@@ -72,7 +72,7 @@ export const PROFILE = {
     "MCA from MDU Rohtak (2024–2026)",
   ],
   shortBio:
-    "MCA from MDU Rohtak (2024–2026). Full Stack Developer building responsive HTML5, CSS3, React.js, Next.js & GSAP interfaces powered by Python, FastAPI, REST APIs, JWT, SQLite, Google OAuth 2.0, and Google Gemini AI.",
+    "MCA from MDU Rohtak (2024–2026). Full Stack Developer building responsive HTML5, CSS3, React.js, Next.js & GSAP interfaces powered by Python, FastAPI, REST APIs, JWT, SQL, PostgreSQL, Google OAuth 2.0, and Google Gemini AI.",
   location: "Faridabad, Haryana, India",
   education: "MCA from MDU Rohtak",
   university: "Maharshi Dayanand University (MDU), Rohtak",
@@ -87,7 +87,7 @@ export const PROFILE = {
 
 export const HERO_STATS = [
   { value: 10, suffix: "+", label: "Projects Built", color: "text-sky-400" },
-  { value: 23, suffix: "+", label: "Tech & Tools", color: "text-emerald-400" },
+  { value: 24, suffix: "+", label: "Tech & Tools", color: "text-emerald-400" },
   { value: 2026, suffix: "", label: "MCA Batch", color: "text-violet-400" },
   { value: 100, suffix: "%", label: "Ready to Learn", color: "text-amber-300" },
 ];
@@ -98,7 +98,7 @@ export const ABOUT_HIGHLIGHTS = [
   { label: "Experience", value: "Fresher · Ready for Real-World Projects", color: "text-emerald-300" },
   { label: "Location", value: "Faridabad, Haryana, India", color: "text-cyan-300" },
   { label: "Frontend", value: "HTML5 · CSS3 · JS · React · Next.js · GSAP", color: "text-sky-200" },
-  { label: "Backend & DB", value: "Python · FastAPI · JWT · REST · SQLite", color: "text-emerald-200" },
+  { label: "Backend & DB", value: "Python · FastAPI · JWT · SQL · PostgreSQL", color: "text-emerald-200" },
   { label: "Design, SEO & AI", value: "SEO · Canva · OAuth 2.0 · Gemini AI", color: "text-fuchsia-300" },
   { label: "Languages", value: "Hindi, English", color: "text-violet-200" },
 ];
@@ -118,7 +118,7 @@ export const JOURNEY_TIMELINE = [
     title: "MCA from MDU Rohtak",
     subtitle: "Master of Computer Applications · Maharshi Dayanand University",
     description:
-      "Specialized in Full Stack Web Development — starting with Frontend (HTML5, CSS3, JavaScript ES6+, React.js, Next.js, Vite, Redux Toolkit, React Router DOM, Tailwind CSS, Bootstrap, GSAP) and advancing into Backend (Python, FastAPI, REST APIs, JWT) & Database (SQLite).",
+      "Specialized in Full Stack Web Development — starting with Frontend (HTML5, CSS3, JavaScript ES6+, React.js, Next.js, Vite, Redux Toolkit, React Router DOM, Tailwind CSS, Bootstrap, GSAP) and advancing into Backend (Python, FastAPI, REST APIs, JWT) & Databases (SQL, PostgreSQL).",
     accent: "from-sky-400 to-cyan-300",
     dot: "bg-sky-400 shadow-[0_0_16px_rgba(56,189,248,0.85)]",
   },
@@ -149,7 +149,7 @@ export const PRINCIPLES = [
   {
     title: "3. Database Handling",
     description:
-      "Structured relational storage using SQLite to manage hospital records, OPD/IPD, billing, blood bank, users, and application workflows reliably.",
+      "Structured relational storage using SQL & PostgreSQL to manage hospital records, OPD/IPD, billing, blood bank, users, and application workflows reliably.",
     accent: "violet",
   },
   {
@@ -165,8 +165,8 @@ export const CAPABILITIES = [
     index: "01",
     title: "Full Stack Web Applications",
     description:
-      "End-to-end web apps combining responsive React.js / Next.js UIs with Python & FastAPI APIs, JWT auth, and SQLite relational persistence.",
-    tags: ["React.js", "Next.js", "Python", "FastAPI", "JWT", "SQLite"],
+      "End-to-end web apps combining responsive React.js / Next.js UIs with Python & FastAPI APIs, JWT auth, and SQL / PostgreSQL persistence.",
+    tags: ["React.js", "Next.js", "Python", "FastAPI", "JWT", "PostgreSQL"],
     accent: "sky",
   },
   {
@@ -228,11 +228,11 @@ export const ARCHITECTURE_SLIDES = [
   {
     id: "database-seo",
     index: "03",
-    title: "SQLite Database, SEO & Security",
+    title: "SQL, PostgreSQL, SEO & Security",
     badge: "Database & Growth",
     description:
-      "Reliable SQLite relational tables supporting full hospital operations alongside threat-detection concepts, Canva visuals, and technical SEO for fast search visibility.",
-    stack: ["SQLite", "RBAC", "SEO", "Canva", "Git/GitHub"],
+      "Reliable SQL & PostgreSQL relational tables supporting full hospital operations alongside threat-detection concepts, Canva visuals, and technical SEO for fast search visibility.",
+    stack: ["SQL", "PostgreSQL", "RBAC", "SEO", "Canva"],
     gradient: "from-violet-500/22 via-fuchsia-500/12 to-transparent",
     badgeClass: "border-violet-400/45 bg-violet-500/15 text-violet-200",
   },
@@ -278,7 +278,8 @@ export const SKILL_GROUPS: SkillGroup[] = [
     description:
       "Structured relational storage powering hospital, user, and project data workflows.",
     skills: [
-      { name: "SQLite", detail: "Relational tables, CRUD queries & persistence", level: 86, category: "Database", accent: "violet" },
+      { name: "SQL", detail: "Relational queries, joins, CRUD & filtering", level: 88, category: "Database", accent: "violet" },
+      { name: "PostgreSQL", detail: "Scalable relational database & indexing", level: 85, category: "Database", accent: "sky" },
       { name: "DBMS Fundamentals", detail: "Schemas, relations & organized records", level: 84, category: "Database", accent: "pink" },
     ],
   },
@@ -320,7 +321,8 @@ export const MARQUEE_ROW_TWO = [
   "FastAPI",
   "REST APIs",
   "JWT",
-  "SQLite",
+  "SQL",
+  "PostgreSQL",
   "Axios",
   "Google OAuth 2.0",
   "Google Gemini AI",
@@ -339,12 +341,12 @@ export const PROJECTS: Project[] = [
     tagline:
       "Comprehensive Smart Hospital Management System digitizing and streamlining hospital operations through one centralized platform.",
     description:
-      "Built with React.js, JavaScript, Python, FastAPI, JWT, SQLite, and REST APIs, MedCore covers Admin Dashboard, Doctor/Patient/OPD/IPD Management, Laboratory, Pharmacy, Billing, Blood Bank, and Emergency Management — enhanced with Google Gemini AI, text-to-speech, Google OAuth 2.0 sign-in, and RBAC.",
+      "Built with React.js, JavaScript, Python, FastAPI, JWT, SQL, PostgreSQL, and REST APIs, MedCore covers Admin Dashboard, Doctor/Patient/OPD/IPD Management, Laboratory, Pharmacy, Billing, Blood Bank, and Emergency Management — enhanced with Google Gemini AI, text-to-speech, Google OAuth 2.0 sign-in, and RBAC.",
     overview:
       "MedCore is a full-scale Smart Hospital Management System designed to replace disconnected paperwork and spreadsheets with a single, connected healthcare web platform. From administrator welcome dashboards to patient appointments, lab reports, pharmacy stock, blood bank inventory, and emergency triage — every department works inside one unified system.",
     problemSolved:
       "Hospitals juggle dozens of daily workflows across reception, doctors, labs, pharmacy, and billing. Fragmented tools slow care down and cause record mismatches. MedCore centralizes every department with JWT authentication and role-based access control (RBAC).",
-    myRole: "Full Stack Developer — Designed UI, built FastAPI REST APIs, JWT/OAuth auth, SQLite schema & Gemini AI features.",
+    myRole: "Full Stack Developer — Designed UI, built FastAPI REST APIs, JWT/OAuth auth, SQL / PostgreSQL schema & Gemini AI features.",
     modules: [
       { name: "Admin Dashboard", detail: "Personalized welcome banner, live IST clock & centralized hospital controls." },
       { name: "Doctor Management", detail: "Doctor profiles, departments, schedules & consultation availability." },
@@ -369,7 +371,8 @@ export const PROJECTS: Project[] = [
       "Python",
       "FastAPI",
       "JWT",
-      "SQLite",
+      "SQL",
+      "PostgreSQL",
       "REST APIs",
       "Google OAuth 2.0",
       "Google Gemini AI",
@@ -377,7 +380,7 @@ export const PROJECTS: Project[] = [
     stackBreakdown: [
       { label: "Frontend", items: ["HTML5", "CSS3", "JavaScript", "React.js"], accent: "sky" },
       { label: "Backend & API", items: ["Python", "FastAPI", "REST APIs", "JWT"], accent: "emerald" },
-      { label: "Database", items: ["SQLite"], accent: "violet" },
+      { label: "Database", items: ["SQL", "PostgreSQL"], accent: "violet" },
       { label: "Auth & AI", items: ["Google OAuth 2.0", "Google Gemini AI", "Text-to-Speech", "RBAC"], accent: "amber" },
     ],
     images: [
@@ -482,17 +485,16 @@ export const PROJECTS: Project[] = [
     ],
     images: [
       {
-        src: "/projects/amazon-ui.jpg",
-        alt: "Amazon Clone live storefront UI screenshot",
-        caption: "Live storefront view with carousel & category product cards",
+        src: "/projects/amazon-clone-real.jpg",
+        alt: "Amazon Clone — Clothes, Electronics, Furniture, Beauty, Toys & Fashion storefront",
+        caption: "Amazon Clone — Live Multi-Category Storefront (HTML5 · CSS3 · JS)",
       },
       {
-        src: "/projects/amazon-cover.jpg",
-        alt: "Amazon Clone showcase banner",
-        caption: "Amazon Clone — Project Banner (HTML5 · CSS3 · JavaScript)",
+        src: "/projects/amazon-ui.jpg",
+        alt: "Amazon Clone alternate storefront carousel view",
+        caption: "Alternate storefront view with hero carousel & product cards",
       },
     ],
-    livePreview: "amazon",
     previewHost: "amazon-clone.local",
     theme: "ecommerce",
     githubUrl: "https://github.com/Bharatkaushik07",
@@ -556,7 +558,7 @@ export const PROJECTS: Project[] = [
     overview:
       "A clean full stack AI chat interface demonstrating how Google Gemini AI APIs can be securely wrapped behind a Python FastAPI endpoint and rendered inside a responsive React.js chat UI with speech synthesis.",
     problemSolved:
-      "Direct client-side AI calls expose keys and offer limited UX control. Routing through FastAPI keeps integrations organized, extensible, and ready for SQLite chat history.",
+      "Direct client-side AI calls expose keys and offer limited UX control. Routing through FastAPI keeps integrations organized, extensible, and ready for PostgreSQL chat history.",
     myRole: "Full Stack Developer — Built React chat UI, FastAPI endpoint & Gemini AI prompt/response pipeline.",
     modules: [
       { name: "Chat Interface", detail: "Clean dark message thread with auto-scroll and typing indicator." },
@@ -624,29 +626,29 @@ export const PROJECTS: Project[] = [
     category: "Backend API · JWT Security Kit",
     filterTag: "Cybersecurity",
     tagline:
-      "Reusable Python, FastAPI, JWT, SQLite & Google OAuth 2.0 authentication starter with role-based access control (RBAC).",
+      "Reusable Python, FastAPI, JWT, SQL, PostgreSQL & Google OAuth 2.0 authentication starter with role-based access control (RBAC).",
     description:
-      "A modular backend foundation designed to speed up new Full Stack apps with clean REST routes, JWT bearer tokens, role permissions (Admin / Staff / User), and SQLite persistence.",
+      "A modular backend foundation designed to speed up new Full Stack apps with clean REST routes, JWT bearer tokens, role permissions (Admin / Staff / User), and PostgreSQL persistence.",
     overview:
-      "Provides a structured FastAPI starter architecture covering login workflows, signed JWT bearer tokens, Google OAuth 2.0 integration concepts, RBAC route guards, and organized SQLite models.",
+      "Provides a structured FastAPI starter architecture covering login workflows, signed JWT bearer tokens, Google OAuth 2.0 integration concepts, RBAC route guards, and organized SQL / PostgreSQL models.",
     problemSolved:
       "Rebuilding auth and role checks for every new project wastes time and introduces mistakes. This starter establishes clean, repeatable JWT & RBAC backend patterns.",
-    myRole: "Backend Developer — Structured FastAPI routers, JWT middleware, SQLite tables & RBAC access guards.",
+    myRole: "Backend Developer — Structured FastAPI routers, JWT middleware, PostgreSQL tables & RBAC access guards.",
     modules: [
       { name: "JWT Token Auth", detail: "Signed stateless bearer token creation & route verification." },
       { name: "Google OAuth 2.0 Flow", detail: "Structured sign-in integration pattern for web clients." },
       { name: "RBAC Role Guards", detail: "Permission separation across Admin, Staff & standard users." },
-      { name: "SQLite User Models", detail: "Clean relational table definitions and CRUD operations." },
+      { name: "PostgreSQL User Models", detail: "Clean relational table definitions and CRUD operations." },
     ],
     highlights: [
-      "Modular FastAPI + JWT + SQLite project layout",
+      "Modular FastAPI + JWT + PostgreSQL project layout",
       "Role-based access control (RBAC) patterns",
       "Google OAuth 2.0 ready sign-in structure",
     ],
-    tech: ["Python", "FastAPI", "JWT", "SQLite", "REST APIs", "Google OAuth 2.0"],
+    tech: ["Python", "FastAPI", "JWT", "SQL", "PostgreSQL", "Google OAuth 2.0"],
     stackBreakdown: [
       { label: "Backend & API", items: ["Python", "FastAPI", "REST APIs", "JWT"], accent: "emerald" },
-      { label: "DB & Auth", items: ["SQLite", "Google OAuth 2.0", "RBAC"], accent: "violet" },
+      { label: "DB & Auth", items: ["SQL", "PostgreSQL", "Google OAuth 2.0", "RBAC"], accent: "violet" },
     ],
     images: [],
     previewHost: "auth-kit.api",
@@ -665,25 +667,25 @@ export const PROJECTS: Project[] = [
     description:
       "Lightweight Kanban-inspired workflow tracker supporting task creation, priority badges, completion filters, and RESTful backend persistence.",
     overview:
-      "A practical CRUD productivity web app showcasing seamless integration between a Redux-powered React.js board and Python/FastAPI REST endpoints stored in SQLite.",
+      "A practical CRUD productivity web app showcasing seamless integration between a Redux-powered React.js board and Python/FastAPI REST endpoints stored in PostgreSQL.",
     problemSolved:
       "Helps students and developers organize daily milestones, assignments, and coding tasks inside a clean distraction-free dark board.",
     myRole: "Full Stack Developer — Designed board UI, Redux slices, Axios calls & FastAPI CRUD routes.",
     modules: [
       { name: "Task CRUD Board", detail: "Create, edit, complete & filter tasks by priority or status." },
       { name: "Axios API Layer", detail: "Clean HTTP request wrapper handling FastAPI responses & errors." },
-      { name: "SQLite Persistence", detail: "Saves tasks reliably across sessions and reloads." },
+      { name: "PostgreSQL Persistence", detail: "Saves tasks reliably across sessions and reloads." },
       { name: "Priority Badges", detail: "Color-coded High / Medium / Low visual indicators." },
     ],
     highlights: [
-      "End-to-end CRUD with React + FastAPI + SQLite",
+      "End-to-end CRUD with React + FastAPI + PostgreSQL",
       "Global state & filters via Redux Toolkit",
       "Fast Vite build with Tailwind CSS styling",
     ],
-    tech: ["React.js", "Vite", "Redux Toolkit", "Axios", "FastAPI", "SQLite"],
+    tech: ["React.js", "Vite", "Redux Toolkit", "Axios", "FastAPI", "SQL", "PostgreSQL"],
     stackBreakdown: [
       { label: "Frontend", items: ["React.js", "Vite", "Redux Toolkit"], accent: "sky" },
-      { label: "Backend & DB", items: ["FastAPI", "Axios", "SQLite"], accent: "emerald" },
+      { label: "Backend & DB", items: ["FastAPI", "Axios", "SQL", "PostgreSQL"], accent: "emerald" },
     ],
     images: [],
     previewHost: "taskflow.local",

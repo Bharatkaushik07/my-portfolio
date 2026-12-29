@@ -56,7 +56,7 @@ const WHY_HIRE_SLIDES = [
     badge: "End-to-End Ownership",
     title: "From Pixel-Perfect UI to FastAPI Backend",
     detail:
-      "I can build the complete vertical slice — React.js / Next.js interfaces, Redux Toolkit state, Python & FastAPI endpoints, and SQLite database persistence.",
+      "I can build the complete vertical slice — React.js / Next.js interfaces, Redux Toolkit state, Python & FastAPI endpoints, and SQL / PostgreSQL persistence.",
     gradient: "from-sky-500/22 via-cyan-500/10 to-transparent",
     badgeCls: "border-sky-400/45 bg-sky-500/15 text-sky-200",
   },
