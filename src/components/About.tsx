@@ -270,9 +270,8 @@ export function About() {
             01 / About Me
           </span>
           <h2 className="heading-underline text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-            Passionate{" "}
-            <span className="text-gradient-violet">Full Stack Developer</span>{" "}
-            turning ideas into real web apps.
+            MCA from MDU Rohtak building{" "}
+            <span className="text-gradient-violet">Full Stack web apps</span>.
           </h2>
         </Reveal>
 
@@ -285,11 +284,7 @@ export function About() {
               Hi, I&apos;m{" "}
               <span className="font-bold text-white">{PROFILE.name}</span> — an{" "}
               <span className="font-semibold text-sky-300">
-                MCA Post Graduate (2024–2026)
-              </span>{" "}
-              from{" "}
-              <span className="font-semibold text-white">
-                {PROFILE.university}
+                MCA from MDU Rohtak (2024–2026)
               </span>{" "}
               based in Faridabad, Haryana. I also hold a{" "}
               <span className="font-semibold text-amber-200">
@@ -306,18 +301,18 @@ export function About() {
               with{" "}
               <span className="text-white">
                 HTML5, CSS3, JavaScript (ES6+), React.js, Next.js, Vite, Redux
-                Toolkit, React Router DOM, Tailwind CSS &amp; Bootstrap
+                Toolkit, React Router DOM, Tailwind CSS, Bootstrap &amp; GSAP
               </span>{" "}
               to engineering fast{" "}
               <span className="font-semibold text-emerald-300">
-                Backend REST APIs
+                Backend REST APIs &amp; JWT Auth
               </span>{" "}
               with <span className="text-white">Python &amp; FastAPI</span>,
               managing structured data in{" "}
               <span className="font-semibold text-violet-300">SQLite</span>, and
-              plugging in real-world features like{" "}
+              plugging in{" "}
               <span className="font-semibold text-fuchsia-300">
-                Google OAuth 2.0 &amp; Google Gemini AI
+                SEO, Canva, Google OAuth 2.0 &amp; Google Gemini AI
               </span>
               .
             </p>

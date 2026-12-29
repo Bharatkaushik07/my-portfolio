@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { Bot, Send, Sparkles, X } from "lucide-react";
-import { PROFILE, PROJECTS } from "@/lib/data";
+import { Bot, Check, Copy, RotateCcw, Send, Sparkles, X } from "lucide-react";
 
 interface ChatMessage {
   id: number;
@@ -11,100 +10,161 @@ interface ChatMessage {
 }
 
 const QUICK_PROMPTS = [
-  "What are Bharat's skills?",
-  "Tell me about MedCore",
-  "Education & batch?",
-  "List 10+ projects",
-  "How to contact him?",
+  "Skills batao",
+  "MedCore ke bare mein",
+  "What is JWT?",
+  "GSAP & SEO kya hai?",
+  "MCA & Contact?",
 ];
 
-// Built-in smart resume knowledge engine (swap with a FastAPI + Google Gemini AI call anytime!)
-function getAssistantReply(query: string): string {
-  const q = query.toLowerCase();
-
-  if (q.includes("medcore") || q.includes("hospital")) {
-    return "MedCore is Bharat's flagship Smart Hospital Management System built with React.js, JavaScript, Python, FastAPI, SQLite, REST APIs, Google OAuth 2.0 & Google Gemini AI. It covers 9 modules: Admin Dashboard, Doctor, Patient, OPD, IPD, Laboratory, Pharmacy, Billing & Blood Bank, and Emergency Management — plus text-to-speech and RBAC!";
-  }
-  if (q.includes("nirnay") || q.includes("alcohol") || q.includes("calculator")) {
-    return "Nirnay Foundation (Suraksha Mission 2026) is a responsive multi-page social-impact web app built with React.js, Vite, Tailwind CSS, React Router DOM, Redux Toolkit, Axios, Python & FastAPI. It features an interactive Alcohol Health Impact Calculator, dynamic image galleries, and quick Helpline access.";
-  }
-  if (q.includes("amazon")) {
-    return "Amazon Clone is a responsive e-commerce storefront crafted with HTML, CSS & JavaScript — featuring custom navigation, a search interface, hero banner slider, and multi-category product cards.";
-  }
-  if (q.includes("cyber") || q.includes("security") || q.includes("defense")) {
-    return "Cyber Security Defense Network simulates network defense mechanisms focused on threat detection strategies, alert severity awareness, and system security hardening.";
-  }
-  if (q.includes("skill") || q.includes("stack") || q.includes("tech")) {
-    return "Frontend: HTML5, CSS3, JavaScript (ES6+), React.js, Next.js, Vite, Redux Toolkit, React Router DOM, Tailwind CSS & Bootstrap.\n\nBackend: Python, FastAPI, REST APIs & Axios.\nDatabase: SQLite.\nTools & AI: Git/GitHub, Google OAuth 2.0, Google Gemini AI, VS Code, Termux & Acode.";
-  }
-  if (q.includes("educat") || q.includes("mca") || q.includes("college") || q.includes("degree") || q.includes("batch")) {
-    return "Bharat Kaushik is an MCA Post Graduate (2024–2026) from Aggarwal College (MDU Rohtak) and holds a B.Com (Vocational) degree from Aggarwal College (2021–2023).";
-  }
-  if (q.includes("project") || q.includes("10") || q.includes("build")) {
-    return `Bharat showcases ${PROJECTS.length}+ projects including 4 flagship builds (MedCore, Nirnay Foundation, Amazon Clone, Cyber Security Defense Network) plus 6 lab/utility builds (Gemini AI Chat Assistant, Health Impact Calculator, FastAPI Auth & RBAC Starter, TaskFlow Manager, Pulse Weather Hub & Portfolio v2). Click any card or press Ctrl+K to inspect!`;
-  }
-  if (q.includes("contact") || q.includes("email") || q.includes("hire") || q.includes("reach") || q.includes("location")) {
-    return `You can email Bharat directly at ${PROFILE.email}, check GitHub (${PROFILE.githubHandle}), or use the Contact form below. He's based in Faridabad, Haryana (Delhi NCR) and open to Full Stack Developer roles (remote & onsite).`;
-  }
-  if (q.includes("fresher") || q.includes("experience") || q.includes("why")) {
-    return "Bharat is a motivated Fresher Full Stack Developer (MCA Post Graduate, 2024–2026) who ships complete vertical slices — from React/Next.js + Redux UIs to Python/FastAPI REST APIs, SQLite storage, Google OAuth 2.0, and Gemini AI. Bilingual in Hindi & English.";
-  }
-
-  return `Great question! I'm Bharat's portfolio assistant. Ask me about his Skills (Frontend/Backend/SQLite), Education (MCA Post Graduate 2024–2026), Projects (MedCore, Nirnay, Amazon Clone, Cyber Defense & more), or how to contact him at ${PROFILE.email}.`;
+function renderFormattedText(text: string) {
+  // Lightweight safe formatting for **bold** and `code` spans
+  const parts = text.split(/(\*\*[^*]+\*\*|`[^`]+`)/g);
+  return parts.map((part, idx) => {
+    if (part.startsWith("**") && part.endsWith("**")) {
+      return (
+        <strong key={idx} className="font-bold text-white">
+          {part.slice(2, -2)}
+        </strong>
+      );
+    }
+    if (part.startsWith("`") && part.endsWith("`")) {
+      return (
+        <code
+          key={idx}
+          className="rounded bg-white/10 px-1 py-0.5 font-mono text-[10.5px] text-sky-300"
+        >
+          {part.slice(1, -1)}
+        </code>
+      );
+    }
+    return <span key={idx}>{part}</span>;
+  });
 }
 
 export function AskBharatAI() {
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState("");
-  const [typing, setTyping] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [mode, setMode] = useState<"gemini-live" | "smart-local">("smart-local");
+  const [copiedId, setCopiedId] = useState<number | null>(null);
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       id: 1,
       role: "assistant",
-      text: "Hey! I'm Ask Bharat AI ✨ Ask me anything about Bharat's MCA background, Full Stack skills, or 10+ projects (like MedCore or Nirnay Foundation).",
+      text: "Hey! Main **Ask Bharat AI** hoon ✨ Mujhse kuch bhi poochho — Bharat ke skills (`HTML5`, `CSS3`, `React.js`, `Next.js`, `GSAP`, `Python`, `FastAPI`, `JWT`, `SEO`, `Canva`), **MCA from MDU Rohtak**, **10+ projects**, ya koi bhi tech doubt!",
     },
   ]);
   const endRef = useRef<HTMLDivElement | null>(null);
+  const streamRef = useRef<number | null>(null);
 
   useEffect(() => {
     const onOpen = () => setOpen(true);
     window.addEventListener("portfolio:open-ai", onOpen);
-    return () => window.removeEventListener("portfolio:open-ai", onOpen);
+    return () => {
+      window.removeEventListener("portfolio:open-ai", onOpen);
+      if (streamRef.current) window.clearInterval(streamRef.current);
+    };
   }, []);
 
   useEffect(() => {
     endRef.current?.scrollIntoView({ behavior: "smooth" });
-  }, [messages, typing, open]);
+  }, [messages, loading, open]);
 
-  const sendQuery = (raw: string) => {
+  const streamAssistantText = (fullText: string) => {
+    const msgId = Date.now() + 1;
+    const words = fullText.split(" ");
+    let cursor = 0;
+
+    setMessages((prev) => [...prev, { id: msgId, role: "assistant", text: "" }]);
+
+    streamRef.current = window.setInterval(() => {
+      cursor += 2;
+      const slice = words.slice(0, cursor).join(" ");
+      setMessages((prev) =>
+        prev.map((m) => (m.id === msgId ? { ...m, text: slice } : m))
+      );
+      if (cursor >= words.length && streamRef.current) {
+        window.clearInterval(streamRef.current);
+        streamRef.current = null;
+      }
+    }, 28);
+  };
+
+  const sendQuery = async (raw: string) => {
     const text = raw.trim();
-    if (!text || typing) return;
+    if (!text || loading) return;
 
     const userMsg: ChatMessage = { id: Date.now(), role: "user", text };
-    setMessages((prev) => [...prev, userMsg]);
+    const nextHistory = [...messages, userMsg];
+    setMessages(nextHistory);
     setInput("");
-    setTyping(true);
+    setLoading(true);
 
-    window.setTimeout(() => {
-      const reply = getAssistantReply(text);
-      setMessages((prev) => [
-        ...prev,
-        { id: Date.now() + 1, role: "assistant", text: reply },
-      ]);
-      setTyping(false);
-    }, 520);
+    try {
+      const res = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          message: text,
+          history: nextHistory.slice(-8).map((m) => ({
+            role: m.role,
+            text: m.text,
+          })),
+        }),
+      });
+      const data = (await res.json()) as {
+        reply?: string;
+        mode?: "gemini-live" | "smart-local";
+      };
+      if (data.mode) setMode(data.mode);
+      setLoading(false);
+      streamAssistantText(
+        data.reply ||
+          "Sorry, main abhi reply nahi kar paya. Dobara try karo!"
+      );
+    } catch {
+      setLoading(false);
+      streamAssistantText(
+        "Network issue aa gaya! Ek baar phir try karo ya Bharat ko `bharatkaushik57@gmail.com` par email karo."
+      );
+    }
   };
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
-    sendQuery(input);
+    void sendQuery(input);
+  };
+
+  const handleClear = () => {
+    if (streamRef.current) {
+      window.clearInterval(streamRef.current);
+      streamRef.current = null;
+    }
+    setMessages([
+      {
+        id: Date.now(),
+        role: "assistant",
+        text: "Chat clear ho gaya! Batao ab kya jaanna hai — **skills**, **projects**, **JWT/GSAP/SEO**, ya kuch aur?",
+      },
+    ]);
+  };
+
+  const handleCopy = async (id: number, text: string) => {
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopiedId(id);
+      setTimeout(() => setCopiedId(null), 1500);
+    } catch {
+      setCopiedId(null);
+    }
   };
 
   return (
-    <div className="fixed bottom-[68px] right-5 z-[110] flex flex-col items-end gap-3">
+    <div className="fixed bottom-4 right-4 z-[110] flex flex-col items-end gap-2.5 sm:bottom-[68px] sm:right-5">
       {open && (
         <div
-          className="animate-kinetic-up glow-card-border flex h-[430px] w-[calc(100vw-2.5rem)] max-w-[360px] flex-col overflow-hidden rounded-2xl border border-white/20 bg-[#080d1a]/95 shadow-[0_28px_90px_rgba(0,0,0,0.85)] backdrop-blur-xl"
+          className="animate-kinetic-up glow-card-border flex h-[430px] w-[calc(100vw-2rem)] max-w-[380px] flex-col overflow-hidden rounded-2xl border border-white/20 bg-[#080d1a]/96 shadow-[0_28px_90px_rgba(0,0,0,0.85)] md:backdrop-blur-xl"
           role="dialog"
           aria-label="Ask Bharat AI assistant"
         >
@@ -118,39 +178,71 @@ export function AskBharatAI() {
                 <p className="text-xs font-extrabold text-white">Ask Bharat AI</p>
                 <p className="flex items-center gap-1 font-mono text-[10px] text-emerald-300">
                   <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
-                  Resume Assistant · Instant
+                  {mode === "gemini-live" ? "Gemini Live AI" : "Gemini-Style Smart AI"}
                 </p>
               </div>
             </div>
-            <button
-              type="button"
-              onClick={() => setOpen(false)}
-              aria-label="Close AI chat"
-              className="flex h-7 w-7 items-center justify-center rounded-lg border border-white/15 bg-white/[0.06] text-zinc-300 hover:text-white"
-            >
-              <X className="h-3.5 w-3.5" />
-            </button>
+            <div className="flex items-center gap-1.5">
+              <button
+                type="button"
+                onClick={handleClear}
+                title="Clear chat"
+                aria-label="Clear chat"
+                className="flex h-7 w-7 items-center justify-center rounded-lg border border-white/15 bg-white/[0.06] text-zinc-300 hover:text-white"
+              >
+                <RotateCcw className="h-3.5 w-3.5" />
+              </button>
+              <button
+                type="button"
+                onClick={() => setOpen(false)}
+                aria-label="Close AI chat"
+                className="flex h-7 w-7 items-center justify-center rounded-lg border border-white/15 bg-white/[0.06] text-zinc-300 hover:text-white"
+              >
+                <X className="h-3.5 w-3.5" />
+              </button>
+            </div>
           </div>
 
           {/* Messages */}
-          <div className="flex-1 space-y-3 overflow-y-auto p-4 text-xs leading-relaxed">
+          <div className="flex-1 space-y-3 overflow-y-auto p-3.5 text-xs leading-relaxed">
             {messages.map((m) => (
               <div
                 key={m.id}
-                className={`flex ${m.role === "user" ? "justify-end" : "justify-start"}`}
+                className={`group flex flex-col ${
+                  m.role === "user" ? "items-end" : "items-start"
+                }`}
               >
                 <div
-                  className={`max-w-[85%] whitespace-pre-line rounded-2xl px-3.5 py-2.5 ${
+                  className={`max-w-[88%] whitespace-pre-line rounded-2xl px-3.5 py-2.5 ${
                     m.role === "user"
                       ? "rounded-br-sm bg-gradient-to-r from-sky-500 to-emerald-400 font-medium text-zinc-950"
                       : "rounded-bl-sm border border-white/10 bg-white/[0.06] text-zinc-100"
                   }`}
                 >
-                  {m.text}
+                  {m.role === "assistant"
+                    ? renderFormattedText(m.text)
+                    : m.text}
                 </div>
+                {m.role === "assistant" && m.text.length > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => void handleCopy(m.id, m.text)}
+                    className="mt-1 inline-flex items-center gap-1 px-1 font-mono text-[9.5px] text-zinc-500 transition-colors hover:text-sky-300"
+                  >
+                    {copiedId === m.id ? (
+                      <>
+                        <Check className="h-2.5 w-2.5 text-emerald-400" /> Copied
+                      </>
+                    ) : (
+                      <>
+                        <Copy className="h-2.5 w-2.5" /> Copy
+                      </>
+                    )}
+                  </button>
+                )}
               </div>
             ))}
-            {typing && (
+            {loading && (
               <div className="flex justify-start">
                 <div className="inline-flex items-center gap-1.5 rounded-2xl border border-white/10 bg-white/[0.05] px-3.5 py-2.5 text-zinc-300">
                   <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-sky-400" />
@@ -168,7 +260,7 @@ export function AskBharatAI() {
               <button
                 key={q}
                 type="button"
-                onClick={() => sendQuery(q)}
+                onClick={() => void sendQuery(q)}
                 className="shrink-0 rounded-full border border-sky-400/30 bg-sky-500/10 px-2.5 py-1 font-mono text-[10px] font-medium text-sky-200 transition-colors hover:border-sky-300/60 hover:bg-sky-500/20"
               >
                 {q}
@@ -185,7 +277,7 @@ export function AskBharatAI() {
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              placeholder="Ask about skills, MedCore, MCA..."
+              placeholder="Kuch bhi poochho (English / Hinglish)..."
               className="flex-1 rounded-xl border border-white/10 bg-[#0b1020] px-3 py-2 text-xs text-white placeholder-zinc-500 outline-none focus:border-sky-400/60"
             />
             <button
@@ -204,7 +296,7 @@ export function AskBharatAI() {
         type="button"
         onClick={() => setOpen((o) => !o)}
         aria-label="Open Ask Bharat AI assistant"
-        className="btn-shine group relative inline-flex items-center gap-2 rounded-full border border-sky-300/50 bg-gradient-to-r from-sky-500 via-violet-500 to-emerald-400 px-4 py-2.5 text-xs font-extrabold text-white shadow-[0_10px_35px_rgba(56,189,248,0.45)] transition-all hover:-translate-y-1 hover:shadow-[0_14px_42px_rgba(168,85,247,0.55)]"
+        className="btn-shine group relative inline-flex items-center gap-2 rounded-full border border-sky-300/50 bg-gradient-to-r from-sky-500 via-violet-500 to-emerald-400 px-3.5 py-2 text-xs font-extrabold text-white shadow-[0_10px_32px_rgba(56,189,248,0.42)] transition-all hover:-translate-y-1 hover:shadow-[0_14px_42px_rgba(168,85,247,0.52)] sm:px-4 sm:py-2.5"
       >
         <Sparkles className="h-4 w-4 animate-pulse" />
         <span>{open ? "Close AI" : "Ask Bharat AI"}</span>

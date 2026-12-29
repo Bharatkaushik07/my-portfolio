@@ -141,9 +141,10 @@ const SPOTLIGHT_SKILLS: {
   { name: "React.js", layer: "Frontend", detail: "Hooks, reusable UI components & SPA architecture across MedCore & Nirnay Foundation.", level: 90, gradient: "from-sky-400 via-cyan-300 to-indigo-400", badge: "border-sky-400/45 bg-sky-500/15 text-sky-200" },
   { name: "Next.js", layer: "Frontend", detail: "Modern App Router architecture, fast routing, SSR readiness & sleek dark UIs.", level: 84, gradient: "from-cyan-400 via-sky-300 to-violet-400", badge: "border-cyan-400/45 bg-cyan-500/15 text-cyan-200" },
   { name: "Redux Toolkit", layer: "Frontend State", detail: "Predictable global state slices powering multi-page calculators & dynamic flows.", level: 85, gradient: "from-violet-400 via-purple-400 to-fuchsia-400", badge: "border-violet-400/45 bg-violet-500/15 text-violet-200" },
-  { name: "Python & FastAPI", layer: "Backend", detail: "High-speed REST APIs powering hospital operations, RBAC & AI features.", level: 89, gradient: "from-emerald-400 via-green-300 to-teal-400", badge: "border-emerald-400/45 bg-emerald-500/15 text-emerald-200" },
+  { name: "GSAP", layer: "Frontend Motion", detail: "ScrollTrigger, smooth timelines & 60fps UI transitions across web apps.", level: 82, gradient: "from-emerald-400 via-teal-300 to-sky-400", badge: "border-emerald-400/45 bg-emerald-500/15 text-emerald-200" },
+  { name: "Python, FastAPI & JWT", layer: "Backend & Auth", detail: "High-speed REST APIs secured with JWT bearer tokens, RBAC & AI routes.", level: 89, gradient: "from-emerald-400 via-green-300 to-teal-400", badge: "border-emerald-400/45 bg-emerald-500/15 text-emerald-200" },
   { name: "SQLite", layer: "Database", detail: "Structured relational tables & CRUD workflows for patient, lab, billing & auth records.", level: 86, gradient: "from-fuchsia-400 via-violet-400 to-sky-400", badge: "border-fuchsia-400/45 bg-fuchsia-500/15 text-fuchsia-200" },
-  { name: "Google Gemini AI & OAuth 2.0", layer: "Auth & AI", detail: "Integrated AI assistant, text-to-speech & secure Google sign-in in MedCore.", level: 86, gradient: "from-amber-300 via-pink-400 to-violet-400", badge: "border-amber-400/45 bg-amber-500/15 text-amber-200" },
+  { name: "SEO, Canva & Gemini AI", layer: "Growth & AI", detail: "On-page SEO (sitemap/JSON-LD), Canva graphics, Google Gemini AI & OAuth 2.0.", level: 87, gradient: "from-amber-300 via-pink-400 to-violet-400", badge: "border-amber-400/45 bg-amber-500/15 text-amber-200" },
 ];
 
 function SkillSpotlightSlider() {

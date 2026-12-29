@@ -37,11 +37,12 @@ const ENDPOINTS: EndpointDef[] = [
     payload: {
       name: PROFILE.name,
       role: PROFILE.role,
-      qualification: "MCA Post Graduate",
-      college: "Aggarwal College (MDU Rohtak)",
+      education: "MCA from MDU Rohtak",
       batch: "2024-2026",
       location: PROFILE.location,
       experience: "Fresher",
+      auth: ["JWT", "Google OAuth 2.0", "RBAC"],
+      seo_and_design: ["SEO", "Canva", "GSAP"],
       open_to_work: true,
     },
   },
@@ -306,7 +307,7 @@ function LiveGitHubCard() {
                   github.com/Bharatkaushik07
                 </p>
                 <p className="mt-0.5 text-[11px] text-zinc-400">
-                  {profile?.bio || "MCA Post Graduate · Full Stack Developer"}
+                  {profile?.bio || "MCA from MDU Rohtak · Full Stack Developer"}
                 </p>
               </div>
             </div>

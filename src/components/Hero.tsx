@@ -45,7 +45,7 @@ import { BrowserRouter } from "react-router-dom";
 
 export const skills = [
   "HTML5", "CSS3", "JavaScript (ES6+)",
-  "React.js", "Next.js", "Vite",
+  "React.js", "Next.js", "GSAP", "Vite",
   "Redux Toolkit", "React Router DOM",
   "Tailwind CSS", "Bootstrap"
 ];
@@ -66,9 +66,8 @@ app = FastAPI(title="MedCore · Full Stack API")
 async def get_profile():
     return {
         "name": "Bharat Kaushik",
-        "qualification": "MCA Post Graduate",
-        "college": "Aggarwal College (2024-2026)",
-        "backend": ["Python", "FastAPI", "REST APIs"],
+        "education": "MCA from MDU Rohtak",
+        "backend": ["Python", "FastAPI", "JWT"],
         "database": "SQLite",
         "ai": "Google Gemini AI + OAuth 2.0"
     }`,
@@ -78,12 +77,12 @@ async def get_profile():
     color: "text-fuchsia-300",
     badgeBg: "border-fuchsia-400/40 bg-fuchsia-500/15 text-fuchsia-300",
     code: `{
-  "frontend": ["HTML", "CSS", "JS", "React.js",
-               "Next.js", "Vite", "Redux Toolkit"],
-  "backend":  ["Python", "FastAPI", "REST APIs"],
+  "frontend": ["HTML5", "CSS3", "JS", "React.js",
+               "Next.js", "GSAP", "Redux Toolkit"],
+  "backend":  ["Python", "FastAPI", "JWT", "REST"],
   "database": ["SQLite"],
-  "tools":    ["Git/GitHub", "VS Code", "Termux",
-               "Acode", "OAuth 2.0", "Gemini AI"],
+  "tools":    ["SEO", "Canva", "Git/GitHub",
+               "OAuth 2.0", "Gemini AI"],
   "status":   "Fresher · Ready to Contribute"
 }`,
   },
@@ -391,7 +390,7 @@ export function Hero() {
             >
               <span className="inline-flex items-center gap-1.5 rounded-lg border border-sky-400/35 bg-sky-500/15 px-3 py-1.5 text-sky-200 shadow-[0_0_18px_rgba(56,189,248,0.16)]">
                 <GraduationCap className="h-4 w-4 text-sky-300" />
-                MCA Post Graduate · Aggarwal College
+                MCA from MDU Rohtak
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-400/35 bg-emerald-500/15 px-3 py-1.5 text-emerald-200 shadow-[0_0_18px_rgba(16,185,129,0.16)]">
                 <MapPin className="h-4 w-4 text-emerald-300" />

@@ -131,10 +131,10 @@ export function ResumeModal({
                 <div className="grid gap-3 sm:grid-cols-2">
                   <div className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
                     <p className="text-sm font-bold text-white">
-                      MCA (Post Graduation)
+                      MCA from MDU Rohtak
                     </p>
                     <p className="text-xs text-zinc-400">
-                      Aggarwal College · MDU Rohtak (2024–2026)
+                      Master of Computer Applications (2024–2026)
                     </p>
                   </div>
                   <div className="rounded-xl border border-white/10 bg-white/[0.03] p-4">

@@ -24,14 +24,14 @@ const FLOATING_ORBS = [
 ];
 
 const FLOATING_CODE_TOKENS = [
-  { text: "<React.js />", left: "4%", color: "text-sky-400/35", duration: "22s", delay: "0s" },
-  { text: "Redux Toolkit", left: "16%", color: "text-violet-400/35", duration: "26s", delay: "4s" },
-  { text: "Tailwind CSS", left: "30%", color: "text-cyan-300/30", duration: "21s", delay: "8s" },
+  { text: "<HTML5 />", left: "4%", color: "text-sky-400/35", duration: "22s", delay: "0s" },
+  { text: "CSS3 · GSAP", left: "16%", color: "text-violet-400/35", duration: "26s", delay: "4s" },
+  { text: "React.js", left: "30%", color: "text-cyan-300/30", duration: "21s", delay: "8s" },
   { text: "FastAPI()", left: "45%", color: "text-emerald-400/35", duration: "25s", delay: "2s" },
-  { text: "REST API", left: "60%", color: "text-amber-300/30", duration: "23s", delay: "6s" },
+  { text: "JWT Auth", left: "60%", color: "text-amber-300/30", duration: "23s", delay: "6s" },
   { text: "SQLite", left: "73%", color: "text-violet-300/35", duration: "20s", delay: "1s" },
   { text: "Gemini AI", left: "84%", color: "text-pink-400/30", duration: "27s", delay: "5s" },
-  { text: "OAuth 2.0", left: "90%", color: "text-emerald-300/30", duration: "24s", delay: "9s" },
+  { text: "SEO Ready", left: "90%", color: "text-emerald-300/30", duration: "24s", delay: "9s" },
 ];
 
 export function BackgroundEffects() {
@@ -42,6 +42,14 @@ export function BackgroundEffects() {
     const prefersReduced = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     ).matches;
+    const isMobile =
+      window.innerWidth < 768 ||
+      window.matchMedia("(pointer: coarse)").matches;
+
+    // Skip heavy canvas & mouse listeners on mobile phones for silky 60fps performance
+    if (prefersReduced || isMobile) {
+      return;
+    }
 
     const handleMouseMove = (e: MouseEvent) => {
       if (spotlightRef.current) {
@@ -50,10 +58,6 @@ export function BackgroundEffects() {
       }
     };
     window.addEventListener("mousemove", handleMouseMove, { passive: true });
-
-    if (prefersReduced) {
-      return () => window.removeEventListener("mousemove", handleMouseMove);
-    }
 
     const canvas = canvasRef.current;
     if (!canvas) {
@@ -71,15 +75,15 @@ export function BackgroundEffects() {
     const pointer = { x: -9999, y: -9999 };
 
     const colors = [
-      "56, 189, 248",  // sky-400
-      "16, 185, 129",  // emerald-500
-      "168, 85, 247",  // purple-500
-      "244, 114, 182", // pink-400
-      "245, 158, 11",  // amber-500
+      "56, 189, 248",
+      "16, 185, 129",
+      "168, 85, 247",
+      "244, 114, 182",
+      "245, 158, 11",
     ];
 
     const resize = () => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
       width = window.innerWidth;
       height = window.innerHeight;
       canvas.width = Math.floor(width * dpr);
@@ -88,15 +92,15 @@ export function BackgroundEffects() {
     };
     resize();
 
-    const count = width < 768 ? 42 : 84;
+    const count = 64;
     const particles: Particle[] = Array.from({ length: count }, (_, i) => ({
       x: Math.random() * width,
       y: Math.random() * height,
-      vx: (Math.random() - 0.5) * 0.65,
-      vy: (Math.random() - 0.5) * 0.65,
-      r: Math.random() * 2.2 + 0.9,
+      vx: (Math.random() - 0.5) * 0.55,
+      vy: (Math.random() - 0.5) * 0.55,
+      r: Math.random() * 2 + 0.9,
       color: colors[i % colors.length],
-      alpha: Math.random() * 0.55 + 0.3,
+      alpha: Math.random() * 0.5 + 0.28,
       pulsePhase: Math.random() * Math.PI * 2,
     }));
 
@@ -130,10 +134,10 @@ export function BackgroundEffects() {
         const dxp = p.x - pointer.x;
         const dyp = p.y - pointer.y;
         const distP = Math.hypot(dxp, dyp);
-        if (distP < 190 && distP > 1) {
+        if (distP < 170 && distP > 1) {
           ctx.beginPath();
-          ctx.strokeStyle = `rgba(${p.color}, ${(1 - distP / 190) * 0.52})`;
-          ctx.lineWidth = 1.1;
+          ctx.strokeStyle = `rgba(${p.color}, ${(1 - distP / 170) * 0.45})`;
+          ctx.lineWidth = 1;
           ctx.moveTo(p.x, p.y);
           ctx.lineTo(pointer.x, pointer.y);
           ctx.stroke();
@@ -142,10 +146,10 @@ export function BackgroundEffects() {
         for (let j = i + 1; j < particles.length; j++) {
           const q = particles[j];
           const dist = Math.hypot(p.x - q.x, p.y - q.y);
-          if (dist < 140) {
+          if (dist < 125) {
             ctx.beginPath();
-            ctx.strokeStyle = `rgba(${p.color}, ${(1 - dist / 140) * 0.24})`;
-            ctx.lineWidth = 0.85;
+            ctx.strokeStyle = `rgba(${p.color}, ${(1 - dist / 125) * 0.22})`;
+            ctx.lineWidth = 0.75;
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(q.x, q.y);
             ctx.stroke();
@@ -179,62 +183,65 @@ export function BackgroundEffects() {
       className="pointer-events-none fixed inset-0 z-0 overflow-hidden"
       aria-hidden="true"
     >
-      {/* Rich vibrant aurora nebula orbs */}
-      <div className="animate-aurora-1 absolute -left-44 -top-44 h-[620px] w-[620px] rounded-full bg-sky-500/[0.2] blur-[130px]" />
-      <div className="animate-aurora-2 absolute -right-40 top-[10%] h-[580px] w-[580px] rounded-full bg-violet-500/[0.2] blur-[135px]" />
-      <div className="animate-aurora-3 absolute bottom-[-160px] left-[12%] h-[560px] w-[640px] rounded-full bg-emerald-400/[0.17] blur-[140px]" />
-      <div className="animate-aurora-4 absolute bottom-[14%] right-[6%] h-[460px] w-[460px] rounded-full bg-fuchsia-500/[0.16] blur-[130px]" />
+      {/* Lightweight gorgeous static gradient on mobile phones (zero GPU lag!) */}
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_15%_12%,rgba(56,189,248,0.16),transparent_42%),radial-gradient(circle_at_85%_20%,rgba(168,85,247,0.16),transparent_42%),radial-gradient(circle_at_30%_85%,rgba(16,185,129,0.14),transparent_45%)] md:hidden" />
 
-      {/* Cyber grid */}
-      <div className="bg-grid-pattern absolute inset-0 opacity-70" />
+      {/* Full animated aurora nebula orbs on desktop only */}
+      <div className="hidden md:block">
+        <div className="animate-aurora-1 absolute -left-44 -top-44 h-[560px] w-[560px] rounded-full bg-sky-500/[0.18] blur-[120px] will-change-transform" />
+        <div className="animate-aurora-2 absolute -right-40 top-[10%] h-[540px] w-[540px] rounded-full bg-violet-500/[0.18] blur-[125px] will-change-transform" />
+        <div className="animate-aurora-3 absolute bottom-[-160px] left-[12%] h-[520px] w-[600px] rounded-full bg-emerald-400/[0.15] blur-[130px] will-change-transform" />
+        <div className="animate-aurora-4 absolute bottom-[14%] right-[6%] h-[420px] w-[420px] rounded-full bg-fuchsia-500/[0.14] blur-[120px] will-change-transform" />
+      </div>
 
-      {/* Rising glowing orbs */}
-      {FLOATING_ORBS.map((orb, idx) => (
-        <span
-          key={`orb-${idx}`}
-          className={`animate-orb-float absolute -bottom-10 rounded-full blur-[1px] ${orb.color}`}
-          style={
-            {
-              left: orb.left,
-              width: orb.size,
-              height: orb.size,
-              "--orb-duration": orb.duration,
-              "--orb-delay": orb.delay,
-            } as React.CSSProperties
-          }
-        />
-      ))}
+      {/* Crisp low-cost grid */}
+      <div className="bg-grid-pattern absolute inset-0 opacity-45 md:opacity-65" />
 
-      {/* Rising floating Full-Stack code tokens */}
-      {FLOATING_CODE_TOKENS.map((token, idx) => (
-        <span
-          key={`tok-${idx}`}
-          className={`animate-orb-float absolute -bottom-12 hidden font-mono text-xs font-semibold tracking-wider sm:block ${token.color}`}
-          style={
-            {
-              left: token.left,
-              "--orb-duration": token.duration,
-              "--orb-delay": token.delay,
-            } as React.CSSProperties
-          }
-        >
-          {token.text}
-        </span>
-      ))}
+      {/* Rising glowing orbs & code tokens on desktop only */}
+      <div className="hidden md:block">
+        {FLOATING_ORBS.map((orb, idx) => (
+          <span
+            key={`orb-${idx}`}
+            className={`animate-orb-float absolute -bottom-10 rounded-full blur-[1px] ${orb.color}`}
+            style={
+              {
+                left: orb.left,
+                width: orb.size,
+                height: orb.size,
+                "--orb-duration": orb.duration,
+                "--orb-delay": orb.delay,
+              } as React.CSSProperties
+            }
+          />
+        ))}
+        {FLOATING_CODE_TOKENS.map((token, idx) => (
+          <span
+            key={`tok-${idx}`}
+            className={`animate-orb-float absolute -bottom-12 font-mono text-xs font-semibold tracking-wider ${token.color}`}
+            style={
+              {
+                left: token.left,
+                "--orb-duration": token.duration,
+                "--orb-delay": token.delay,
+              } as React.CSSProperties
+            }
+          >
+            {token.text}
+          </span>
+        ))}
+        <div className="animate-scan-beam absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-transparent via-cyan-400/[0.07] to-transparent" />
+      </div>
 
-      {/* Sweeping energy scan beam */}
-      <div className="animate-scan-beam absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-transparent via-cyan-400/[0.08] to-transparent" />
+      {/* Constellation canvas (desktop only) */}
+      <canvas ref={canvasRef} className="hidden h-full w-full md:block" />
 
-      {/* Constellation canvas */}
-      <canvas ref={canvasRef} className="absolute inset-0 h-full w-full" />
-
-      {/* Interactive multi-hue mouse spotlight */}
+      {/* Mouse spotlight (desktop only) */}
       <div
         ref={spotlightRef}
         className="absolute inset-0 hidden transition-opacity duration-300 md:block"
         style={{
           background:
-            "radial-gradient(580px circle at var(--mx, 50%) var(--my, 20%), rgba(56, 189, 248, 0.16), rgba(168, 85, 247, 0.09) 40%, transparent 72%)",
+            "radial-gradient(560px circle at var(--mx, 50%) var(--my, 20%), rgba(56, 189, 248, 0.14), rgba(168, 85, 247, 0.08) 40%, transparent 72%)",
         }}
       />
     </div>

@@ -67,15 +67,15 @@ export const PROFILE = {
   roles: [
     "Full Stack Developer",
     "React.js & Next.js Developer",
-    "Redux Toolkit & Tailwind Builder",
-    "Python & FastAPI Backend Developer",
-    "MCA Post Graduate (2024–2026)",
+    "GSAP & Tailwind UI Builder",
+    "Python, FastAPI & JWT Developer",
+    "MCA from MDU Rohtak (2024–2026)",
   ],
   shortBio:
-    "MCA Post Graduate from Aggarwal College (MDU Rohtak, 2024–2026) based in Faridabad, Haryana. Full Stack Developer building responsive React.js, Next.js & Redux Toolkit interfaces powered by Python, FastAPI, SQLite, REST APIs, Google OAuth 2.0, and Google Gemini AI.",
+    "MCA from MDU Rohtak (2024–2026) based in Faridabad, Haryana. Full Stack Developer building responsive HTML5, CSS3, React.js, Next.js & GSAP interfaces powered by Python, FastAPI, REST APIs, JWT, SQLite, Google OAuth 2.0, and Google Gemini AI.",
   location: "Faridabad, Haryana, India",
-  education: "MCA Post Graduate · Aggarwal College",
-  university: "Aggarwal College (MDU Rohtak)",
+  education: "MCA from MDU Rohtak",
+  university: "Maharshi Dayanand University (MDU), Rohtak",
   availability: "Fresher · Open to Full Stack Developer roles",
   email: "bharatkaushik57@gmail.com",
   githubHandle: "@Bharatkaushik07",
@@ -87,19 +87,19 @@ export const PROFILE = {
 
 export const HERO_STATS = [
   { value: 10, suffix: "+", label: "Projects Built", color: "text-sky-400" },
-  { value: 19, suffix: "+", label: "Tech Skills", color: "text-emerald-400" },
+  { value: 23, suffix: "+", label: "Tech & Tools", color: "text-emerald-400" },
   { value: 2026, suffix: "", label: "MCA Batch", color: "text-violet-400" },
   { value: 100, suffix: "%", label: "Ready to Learn", color: "text-amber-300" },
 ];
 
 export const ABOUT_HIGHLIGHTS = [
-  { label: "Post Graduation", value: "MCA · Aggarwal College (2024–2026)", color: "text-sky-300" },
+  { label: "Post Graduation", value: "MCA from MDU Rohtak (2024–2026)", color: "text-sky-300" },
   { label: "Graduation", value: "B.Com (Vocational) · (2021–2023)", color: "text-amber-200" },
   { label: "Experience", value: "Fresher · Ready for Real-World Projects", color: "text-emerald-300" },
   { label: "Location", value: "Faridabad, Haryana, India", color: "text-cyan-300" },
-  { label: "Frontend", value: "HTML · CSS · JS · React · Next.js · Redux", color: "text-sky-200" },
-  { label: "Backend & DB", value: "Python · FastAPI · REST APIs · SQLite", color: "text-emerald-200" },
-  { label: "Auth & AI", value: "Google OAuth 2.0 · Google Gemini AI", color: "text-fuchsia-300" },
+  { label: "Frontend", value: "HTML5 · CSS3 · JS · React · Next.js · GSAP", color: "text-sky-200" },
+  { label: "Backend & DB", value: "Python · FastAPI · JWT · REST · SQLite", color: "text-emerald-200" },
+  { label: "Design, SEO & AI", value: "SEO · Canva · OAuth 2.0 · Gemini AI", color: "text-fuchsia-300" },
   { label: "Languages", value: "Hindi, English", color: "text-violet-200" },
 ];
 
@@ -115,19 +115,19 @@ export const JOURNEY_TIMELINE = [
   },
   {
     period: "2024 – 2026 · Post Graduation",
-    title: "Master of Computer Applications (MCA)",
-    subtitle: "Aggarwal College · MDU Rohtak",
+    title: "MCA from MDU Rohtak",
+    subtitle: "Master of Computer Applications · Maharshi Dayanand University",
     description:
-      "Specialized in Full Stack Web Development — starting with Frontend (HTML, CSS, JavaScript ES6+, React.js, Next.js, Vite, Redux Toolkit, React Router DOM, Tailwind CSS, Bootstrap) and expanding into Backend (Python, FastAPI, REST APIs) and Database (SQLite).",
+      "Specialized in Full Stack Web Development — starting with Frontend (HTML5, CSS3, JavaScript ES6+, React.js, Next.js, Vite, Redux Toolkit, React Router DOM, Tailwind CSS, Bootstrap, GSAP) and advancing into Backend (Python, FastAPI, REST APIs, JWT) & Database (SQLite).",
     accent: "from-sky-400 to-cyan-300",
     dot: "bg-sky-400 shadow-[0_0_16px_rgba(56,189,248,0.85)]",
   },
   {
     period: "Hands-On Builds & Integrations",
-    title: "Real-World Full Stack & AI Projects",
+    title: "Real-World Full Stack, SEO & AI Projects",
     subtitle: "MedCore · Nirnay Foundation · Amazon Clone · Cyber Security",
     description:
-      "Built complete web platforms integrating Google OAuth 2.0 sign-in, Google Gemini AI, text-to-speech, Redux Toolkit state flows, Axios REST communication, RBAC, and network defense simulation.",
+      "Built 10+ web platforms integrating Google OAuth 2.0, JWT auth, Google Gemini AI, text-to-speech, Redux Toolkit state flows, Axios REST communication, RBAC, Canva visuals, and SEO best practices.",
     accent: "from-emerald-400 to-teal-300",
     dot: "bg-emerald-400 shadow-[0_0_16px_rgba(52,211,153,0.85)]",
   },
@@ -135,15 +135,15 @@ export const JOURNEY_TIMELINE = [
 
 export const PRINCIPLES = [
   {
-    title: "1. Frontend Craft",
+    title: "1. Frontend & Motion",
     description:
-      "Responsive, multi-page user interfaces built with HTML5, CSS3, JavaScript (ES6+), React.js, Next.js, Vite, Redux Toolkit, React Router DOM, Tailwind CSS & Bootstrap.",
+      "Responsive, animated UIs built with HTML5, CSS3, JavaScript (ES6+), React.js, Next.js, Vite, Redux Toolkit, React Router DOM, Tailwind CSS, Bootstrap & GSAP.",
     accent: "sky",
   },
   {
-    title: "2. Backend & APIs",
+    title: "2. Backend, APIs & JWT",
     description:
-      "Clean server logic and fast RESTful APIs built using Python & FastAPI, connected seamlessly to React/Next.js apps via Axios and role-based access control (RBAC).",
+      "Clean server logic and fast RESTful APIs built with Python & FastAPI, secured with JWT token auth, Axios integration & role-based access control (RBAC).",
     accent: "emerald",
   },
   {
@@ -153,9 +153,9 @@ export const PRINCIPLES = [
     accent: "violet",
   },
   {
-    title: "4. Auth, AI & Tooling",
+    title: "4. SEO, Design & AI",
     description:
-      "Practical integration of Google OAuth 2.0 sign-in and Google Gemini AI, backed by daily workflows in Git/GitHub, VS Code, Termux, and Acode.",
+      "Google OAuth 2.0, Google Gemini AI, on-page SEO, Canva graphics, and daily workflows in Git/GitHub, VS Code, Termux, and Acode.",
     accent: "amber",
   },
 ];
@@ -165,32 +165,32 @@ export const CAPABILITIES = [
     index: "01",
     title: "Full Stack Web Applications",
     description:
-      "End-to-end web apps combining responsive React.js / Next.js UIs with Python & FastAPI APIs and SQLite relational persistence.",
-    tags: ["React.js", "Next.js", "Python", "FastAPI", "SQLite"],
+      "End-to-end web apps combining responsive React.js / Next.js UIs with Python & FastAPI APIs, JWT auth, and SQLite relational persistence.",
+    tags: ["React.js", "Next.js", "Python", "FastAPI", "JWT", "SQLite"],
     accent: "sky",
   },
   {
     index: "02",
-    title: "Responsive Frontend & State",
+    title: "Animated Frontend & State",
     description:
-      "Clean, mobile-first interfaces with smooth animations, multi-page routing via React Router DOM, and predictable Redux Toolkit state.",
-    tags: ["HTML5", "CSS3", "Tailwind", "Bootstrap", "Redux Toolkit"],
+      "Mobile-first HTML5/CSS3 interfaces with smooth GSAP & keyframe motion, multi-page routing, and predictable Redux Toolkit state.",
+    tags: ["HTML5", "CSS3", "GSAP", "Tailwind CSS", "Redux Toolkit"],
     accent: "violet",
   },
   {
     index: "03",
-    title: "REST APIs & Backend Logic",
+    title: "REST APIs & Authentication",
     description:
-      "Well-structured CRUD endpoints, Axios integration, clean JSON responses, and role-based access control (RBAC) for real-world apps.",
-    tags: ["FastAPI", "REST APIs", "Axios", "RBAC"],
+      "Well-structured CRUD endpoints, Axios integration, JWT token auth, Google OAuth 2.0 sign-in, and role-based access control (RBAC).",
+    tags: ["FastAPI", "REST APIs", "JWT", "OAuth 2.0", "Axios"],
     accent: "emerald",
   },
   {
     index: "04",
-    title: "Auth, AI & Smart Integrations",
+    title: "SEO, Design & AI Features",
     description:
-      "Modern features like Google OAuth 2.0 sign-in, Google Gemini AI assistants, text-to-speech tools, and security awareness concepts.",
-    tags: ["Google OAuth 2.0", "Gemini AI", "TTS", "Git/GitHub"],
+      "Search-friendly SEO metadata & sitemaps, clean Canva visuals, Google Gemini AI assistants, and text-to-speech accessibility tools.",
+    tags: ["SEO", "Canva", "Google Gemini AI", "Git/GitHub"],
     accent: "amber",
   },
 ];
@@ -199,58 +199,59 @@ export const STRENGTHS = [
   { title: "Fast Learner", detail: "Quickly adapts to new frameworks, APIs, and project architectures." },
   { title: "Problem Solver", detail: "Breaks complex features like hospital workflows into clean modular steps." },
   { title: "Bilingual Communicator", detail: "Comfortable collaborating clearly in both Hindi and English." },
-  { title: "Remote & Onsite Ready", detail: "Based in Faridabad, Haryana (Delhi NCR) — open to flexible teams." },
+  { title: "Phone & Laptop Ready", detail: "Every layout is responsive, fast & tuned for mobile and desktop." },
 ];
 
 export const ARCHITECTURE_SLIDES = [
   {
     id: "frontend-layer",
     index: "01",
-    title: "Responsive Frontend & State Management",
+    title: "Responsive Frontend & GSAP Motion",
     badge: "Frontend Layer",
     description:
-      "Interactive multi-page interfaces engineered with HTML5, CSS3, JavaScript (ES6+), React.js, Next.js, Vite, Tailwind CSS, and Bootstrap — with custom routing (React Router DOM) and Redux Toolkit state flows.",
-    stack: ["HTML5", "CSS3", "React.js", "Next.js", "Vite", "Redux Toolkit"],
+      "Interactive multi-page interfaces engineered with HTML5, CSS3, JavaScript (ES6+), React.js, Next.js, Vite, Tailwind CSS, Bootstrap & GSAP — with custom routing and Redux Toolkit state flows.",
+    stack: ["HTML5", "CSS3", "React.js", "Next.js", "GSAP", "Redux Toolkit"],
     gradient: "from-sky-500/22 via-cyan-500/12 to-transparent",
     badgeClass: "border-sky-400/45 bg-sky-500/15 text-sky-200",
   },
   {
     id: "backend-apis",
     index: "02",
-    title: "Python, FastAPI & REST API Layer",
+    title: "Python, FastAPI, REST APIs & JWT Auth",
     badge: "Backend Layer",
     description:
-      "Fast, structured backend endpoints powered by Python and FastAPI, handling authentication (Google OAuth 2.0), AI integration (Google Gemini AI), RBAC, and smooth Axios API communication.",
-    stack: ["Python", "FastAPI", "REST APIs", "Axios", "OAuth 2.0", "Gemini AI"],
+      "Fast, structured backend endpoints powered by Python and FastAPI, handling JWT authentication, Google OAuth 2.0, AI integration (Google Gemini AI), RBAC, and smooth Axios communication.",
+    stack: ["Python", "FastAPI", "REST APIs", "JWT", "Axios", "Gemini AI"],
     gradient: "from-emerald-500/22 via-teal-500/12 to-transparent",
     badgeClass: "border-emerald-400/45 bg-emerald-500/15 text-emerald-200",
   },
   {
-    id: "database-security",
+    id: "database-seo",
     index: "03",
-    title: "SQLite Database & Security Hardening",
-    badge: "Database & Security",
+    title: "SQLite Database, SEO & Security",
+    badge: "Database & Growth",
     description:
-      "Reliable SQLite relational tables supporting full hospital operations (OPD/IPD, billing, pharmacy, blood bank) alongside threat-detection concepts and network defense simulation.",
-    stack: ["SQLite", "RBAC", "Threat Detection", "Security Hardening", "Git/GitHub"],
+      "Reliable SQLite relational tables supporting full hospital operations alongside threat-detection concepts, Canva visuals, and technical SEO for fast search visibility.",
+    stack: ["SQLite", "RBAC", "SEO", "Canva", "Git/GitHub"],
     gradient: "from-violet-500/22 via-fuchsia-500/12 to-transparent",
     badgeClass: "border-violet-400/45 bg-violet-500/15 text-violet-200",
   },
 ];
 
-// STRICT ORDER: Frontend (including Next.js!) -> Backend -> Database -> Tools & AI
+// STRICT ORDER: Frontend (HTML5, CSS3, Next.js, GSAP) -> Backend (Python, FastAPI, REST APIs, JWT, Axios) -> Database -> Tools, Design, SEO & AI
 export const SKILL_GROUPS: SkillGroup[] = [
   {
     title: "Frontend Skills",
     tag: "Frontend",
     description:
-      "Modern, responsive user interfaces, SSR/App Router apps, routing, and centralized state management.",
+      "Modern, responsive user interfaces, SSR/App Router apps, smooth GSAP motion, and state management.",
     skills: [
-      { name: "HTML (HTML5)", detail: "Semantic & accessible page structure", level: 94, category: "Frontend", accent: "sky" },
-      { name: "CSS (CSS3)", detail: "Flexbox, Grid, responsive & keyframes", level: 92, category: "Frontend", accent: "sky" },
+      { name: "HTML5", detail: "Semantic & SEO-friendly page structure", level: 95, category: "Frontend", accent: "sky" },
+      { name: "CSS3", detail: "Flexbox, Grid, responsive & keyframe motion", level: 93, category: "Frontend", accent: "sky" },
       { name: "JavaScript (ES6+)", detail: "Async/await, DOM & modern JS patterns", level: 89, category: "Frontend", accent: "amber" },
       { name: "React.js", detail: "Hooks, reusable UI & component architecture", level: 90, category: "Frontend", accent: "sky" },
-      { name: "Next.js", detail: "App Router, modern routing & fast React apps", level: 84, category: "Frontend", accent: "sky" },
+      { name: "Next.js", detail: "App Router, SEO metadata & fast React apps", level: 85, category: "Frontend", accent: "sky" },
+      { name: "GSAP", detail: "ScrollTrigger, timelines & 60fps UI animations", level: 82, category: "Frontend", accent: "emerald" },
       { name: "Vite", detail: "Fast dev server & modern frontend bundling", level: 86, category: "Frontend", accent: "violet" },
       { name: "Redux Toolkit", detail: "Centralized state slices & store flows", level: 85, category: "Frontend", accent: "violet" },
       { name: "React Router DOM", detail: "Multi-page SPA routing & navigation", level: 87, category: "Frontend", accent: "pink" },
@@ -262,12 +263,13 @@ export const SKILL_GROUPS: SkillGroup[] = [
     title: "Backend Skills",
     tag: "Backend",
     description:
-      "Fast API endpoints, server-side logic, and seamless client-server communication.",
+      "Fast API endpoints, JWT authentication, server-side logic, and seamless client-server communication.",
     skills: [
       { name: "Python", detail: "Core backend programming & logic", level: 89, category: "Backend", accent: "emerald" },
-      { name: "FastAPI", detail: "High-speed Python REST API framework", level: 87, category: "Backend", accent: "emerald" },
+      { name: "FastAPI", detail: "High-speed Python REST API framework", level: 88, category: "Backend", accent: "emerald" },
       { name: "REST APIs", detail: "CRUD endpoints, JSON & HTTP workflows", level: 90, category: "Backend", accent: "emerald" },
-      { name: "Axios", detail: "Client-to-API requests & response handling", level: 85, category: "Backend", accent: "amber" },
+      { name: "JWT", detail: "Token-based auth, protected routes & sessions", level: 85, category: "Backend", accent: "pink" },
+      { name: "Axios", detail: "Client-to-API requests & response handling", level: 86, category: "Backend", accent: "amber" },
     ],
   },
   {
@@ -281,14 +283,16 @@ export const SKILL_GROUPS: SkillGroup[] = [
     ],
   },
   {
-    title: "Tools, Auth & AI Integrations",
+    title: "Tools, Design, SEO & AI",
     tag: "Tools & AI",
     description:
-      "Developer tools, version control, authentication, and AI-powered application features.",
+      "Version control, authentication, AI features, search optimization, and visual design tools.",
     skills: [
       { name: "Git / GitHub", detail: "Version control, commits & repositories", level: 88, category: "Tools & AI", accent: "amber" },
       { name: "Google OAuth 2.0", detail: "Secure Google sign-in authentication", level: 84, category: "Tools & AI", accent: "emerald" },
-      { name: "Google Gemini AI", detail: "AI assistant & text-to-speech features", level: 86, category: "Tools & AI", accent: "pink" },
+      { name: "Google Gemini AI", detail: "AI assistant & text-to-speech features", level: 87, category: "Tools & AI", accent: "pink" },
+      { name: "SEO", detail: "Meta tags, Open Graph, sitemap & JSON-LD", level: 85, category: "Tools & AI", accent: "emerald" },
+      { name: "Canva", detail: "UI banners, thumbnails & graphic assets", level: 88, category: "Tools & AI", accent: "sky" },
       { name: "VS Code", detail: "Primary desktop development editor", level: 92, category: "Tools & AI", accent: "sky" },
       { name: "Termux", detail: "Mobile Linux terminal & CLI workflow", level: 82, category: "Tools & AI", accent: "emerald" },
       { name: "Acode", detail: "On-the-go mobile code editor", level: 84, category: "Tools & AI", accent: "amber" },
@@ -296,13 +300,14 @@ export const SKILL_GROUPS: SkillGroup[] = [
   },
 ];
 
-// Marquee Row 1 = Frontend (with Next.js!) | Row 2 = Backend, Database, Auth & AI
+// Marquee Row 1 = Frontend (HTML5, CSS3, Next.js, GSAP) | Row 2 = Backend, Database, JWT, SEO, Canva & AI
 export const MARQUEE_ROW_ONE = [
   "HTML5",
   "CSS3",
   "JavaScript (ES6+)",
   "React.js",
   "Next.js",
+  "GSAP",
   "Vite",
   "Redux Toolkit",
   "React Router DOM",
@@ -314,12 +319,14 @@ export const MARQUEE_ROW_TWO = [
   "Python",
   "FastAPI",
   "REST APIs",
+  "JWT",
   "SQLite",
   "Axios",
   "Google OAuth 2.0",
   "Google Gemini AI",
+  "SEO",
+  "Canva",
   "Git / GitHub",
-  "VS Code · Termux · Acode",
 ];
 
 export const PROJECTS: Project[] = [
@@ -332,12 +339,12 @@ export const PROJECTS: Project[] = [
     tagline:
       "Comprehensive Smart Hospital Management System digitizing and streamlining hospital operations through one centralized platform.",
     description:
-      "Built with React.js, Python, FastAPI, SQLite, and REST APIs, MedCore covers Admin Dashboard, Doctor/Patient/OPD/IPD Management, Laboratory, Pharmacy, Billing, Blood Bank, and Emergency Management — enhanced with Google Gemini AI, text-to-speech, Google OAuth 2.0 sign-in, and RBAC.",
+      "Built with React.js, JavaScript, Python, FastAPI, JWT, SQLite, and REST APIs, MedCore covers Admin Dashboard, Doctor/Patient/OPD/IPD Management, Laboratory, Pharmacy, Billing, Blood Bank, and Emergency Management — enhanced with Google Gemini AI, text-to-speech, Google OAuth 2.0 sign-in, and RBAC.",
     overview:
       "MedCore is a full-scale Smart Hospital Management System designed to replace disconnected paperwork and spreadsheets with a single, connected healthcare web platform. From administrator welcome dashboards to patient appointments, lab reports, pharmacy stock, blood bank inventory, and emergency triage — every department works inside one unified system.",
     problemSolved:
-      "Hospitals juggle dozens of daily workflows across reception, doctors, labs, pharmacy, and billing. Fragmented tools slow care down and cause record mismatches. MedCore centralizes every department with role-based access control (RBAC) so each staff member sees exactly what they need.",
-    myRole: "Full Stack Developer — Designed UI, built FastAPI REST APIs, SQLite schema, OAuth 2.0 sign-in & Gemini AI features.",
+      "Hospitals juggle dozens of daily workflows across reception, doctors, labs, pharmacy, and billing. Fragmented tools slow care down and cause record mismatches. MedCore centralizes every department with JWT authentication and role-based access control (RBAC).",
+    myRole: "Full Stack Developer — Designed UI, built FastAPI REST APIs, JWT/OAuth auth, SQLite schema & Gemini AI features.",
     modules: [
       { name: "Admin Dashboard", detail: "Personalized welcome banner, live IST clock & centralized hospital controls." },
       { name: "Doctor Management", detail: "Doctor profiles, departments, schedules & consultation availability." },
@@ -352,23 +359,24 @@ export const PROJECTS: Project[] = [
     highlights: [
       "Admin, Doctor, Patient, OPD/IPD, Lab, Pharmacy, Billing, Blood Bank & Emergency",
       "Integrated Google Gemini AI assistant & text-to-speech accessibility",
-      "Google OAuth 2.0 sign-in with role-based access control (RBAC)",
+      "Google OAuth 2.0, JWT authentication & role-based access control (RBAC)",
     ],
     tech: [
-      "React.js",
+      "HTML5",
+      "CSS3",
       "JavaScript",
+      "React.js",
       "Python",
       "FastAPI",
+      "JWT",
       "SQLite",
       "REST APIs",
       "Google OAuth 2.0",
       "Google Gemini AI",
-      "HTML5",
-      "CSS3",
     ],
     stackBreakdown: [
-      { label: "Frontend", items: ["React.js", "JavaScript", "HTML5", "CSS3"], accent: "sky" },
-      { label: "Backend & API", items: ["Python", "FastAPI", "REST APIs"], accent: "emerald" },
+      { label: "Frontend", items: ["HTML5", "CSS3", "JavaScript", "React.js"], accent: "sky" },
+      { label: "Backend & API", items: ["Python", "FastAPI", "REST APIs", "JWT"], accent: "emerald" },
       { label: "Database", items: ["SQLite"], accent: "violet" },
       { label: "Auth & AI", items: ["Google OAuth 2.0", "Google Gemini AI", "Text-to-Speech", "RBAC"], accent: "amber" },
     ],
@@ -398,7 +406,7 @@ export const PROJECTS: Project[] = [
       "Nirnay Recovery Foundation (Suraksha Mission 2026) is a compassionate, multi-page social-impact web application focused on addiction recovery awareness and family safety. It combines clean Hindi-English messaging with interactive tools that help users understand health impacts and reach helpline support quickly.",
     problemSolved:
       "Many people seeking awareness or recovery guidance encounter cluttered or outdated pages. Nirnay presents structured, approachable sections — including an interactive Alcohol Health Impact Calculator, Reality Check, Community support, Bachon Ki Suraksha, and quick Helpline access.",
-    myRole: "Full Stack Developer — Built multi-page React + Vite frontend, Redux Toolkit state, custom routing & FastAPI integration.",
+    myRole: "Full Stack Developer — Built multi-page React + Vite frontend, Redux Toolkit state, custom routing, Canva assets & FastAPI integration.",
     modules: [
       { name: "Health Impact Calculator", detail: "Interactive Alcohol Health Impact Calculator delivering personalized awareness insights." },
       { name: "Reality Check & Home", detail: "High-impact Hindi-English storytelling centered on \"One Choice Changes a Family.\"" },
@@ -413,6 +421,8 @@ export const PROJECTS: Project[] = [
       "Centralized Redux Toolkit state management & Axios + FastAPI backend",
     ],
     tech: [
+      "HTML5",
+      "CSS3",
       "React.js",
       "Vite",
       "Tailwind CSS",
@@ -423,9 +433,9 @@ export const PROJECTS: Project[] = [
       "FastAPI",
     ],
     stackBreakdown: [
-      { label: "Frontend", items: ["React.js", "Vite", "Tailwind CSS", "React Router DOM"], accent: "sky" },
+      { label: "Frontend", items: ["HTML5", "CSS3", "React.js", "Vite", "Tailwind CSS", "React Router DOM"], accent: "sky" },
       { label: "State & API", items: ["Redux Toolkit", "Axios"], accent: "violet" },
-      { label: "Backend", items: ["Python", "FastAPI"], accent: "emerald" },
+      { label: "Backend & Design", items: ["Python", "FastAPI", "Canva"], accent: "emerald" },
     ],
     images: [
       {
@@ -446,14 +456,14 @@ export const PROJECTS: Project[] = [
     category: "E-Commerce Web Application",
     filterTag: "E-Commerce",
     tagline:
-      "Responsive e-commerce web application developed using HTML, CSS, and JavaScript.",
+      "Responsive e-commerce web application developed using HTML5, CSS3, and JavaScript.",
     description:
-      "Recreates core online storefront patterns including product listings grid, clean search interface, hero slider, and custom responsive navigation built purely with semantic HTML, CSS, and vanilla JavaScript.",
+      "Recreates core online storefront patterns including product listings grid, clean search interface, hero slider, and custom responsive navigation built purely with semantic HTML5, CSS3, and vanilla JavaScript.",
     overview:
-      "This Amazon Clone storefront project strengthens core web engineering fundamentals without relying on heavy frameworks — recreating multi-column product cards, a sticky navigation header, search bar, hero carousel banner, and responsive mobile layout using clean HTML, CSS, and JavaScript.",
+      "This Amazon Clone storefront project strengthens core web engineering fundamentals without relying on heavy frameworks — recreating multi-column product cards, a sticky navigation header, search bar, hero carousel banner, and responsive mobile layout using clean HTML5, CSS3, and JavaScript.",
     problemSolved:
-      "Designed as a practical frontend engineering exercise to master CSS Grid/Flexbox layouts, DOM interactivity, e-commerce navigation hierarchy, and responsive design patterns from scratch.",
-    myRole: "Web Developer — Hand-coded semantic HTML structure, responsive CSS styling, and interactive JavaScript components.",
+      "Designed as a practical frontend engineering exercise to master CSS3 Grid/Flexbox layouts, DOM interactivity, e-commerce navigation hierarchy, and responsive design patterns from scratch.",
+    myRole: "Web Developer — Hand-coded semantic HTML5 structure, responsive CSS3 styling, and interactive JavaScript components.",
     modules: [
       { name: "Custom Navigation Header", detail: "Top Amazon-inspired header with brand slot, location bar, account & cart UI." },
       { name: "Search Interface", detail: "Clean category selector and interactive storefront search bar layout." },
@@ -463,12 +473,12 @@ export const PROJECTS: Project[] = [
     highlights: [
       "Responsive multi-category product listings & card layouts",
       "Clean search interface and interactive storefront header",
-      "Custom navigation bar built with pure HTML, CSS & JavaScript",
+      "Custom navigation bar built with pure HTML5, CSS3 & JavaScript",
     ],
-    tech: ["HTML", "CSS", "JavaScript"],
+    tech: ["HTML5", "CSS3", "JavaScript"],
     stackBreakdown: [
-      { label: "Core Web", items: ["HTML", "CSS", "JavaScript"], accent: "amber" },
-      { label: "Layout", items: ["Flexbox", "CSS Grid", "Responsive Design"], accent: "sky" },
+      { label: "Core Web", items: ["HTML5", "CSS3", "JavaScript"], accent: "amber" },
+      { label: "Layout", items: ["Flexbox", "CSS3 Grid", "Responsive Design"], accent: "sky" },
     ],
     images: [
       {
@@ -479,7 +489,7 @@ export const PROJECTS: Project[] = [
       {
         src: "/projects/amazon-cover.jpg",
         alt: "Amazon Clone showcase banner",
-        caption: "Amazon Clone — Project Banner (HTML · CSS · JavaScript)",
+        caption: "Amazon Clone — Project Banner (HTML5 · CSS3 · JavaScript)",
       },
     ],
     livePreview: "amazon",
@@ -497,7 +507,7 @@ export const PROJECTS: Project[] = [
     tagline:
       "Simulation of network defense mechanisms focused on threat detection strategies and system security hardening.",
     description:
-      "Explores how defensive layers protect modern systems through real-time alert awareness, threat detection modeling, validation practices, and structured system security hardening concepts.",
+      "Explores how defensive layers protect modern systems through real-time alert awareness, threat detection modeling, JWT security practices, and structured system security hardening concepts.",
     overview:
       "Cyber Security Defense Network is a security-focused project simulating how modern network defense layers detect threats, monitor suspicious activity, and harden system boundaries against common attack surfaces.",
     problemSolved:
@@ -506,18 +516,18 @@ export const PROJECTS: Project[] = [
     modules: [
       { name: "Network Defense Simulation", detail: "Layered defense visualization illustrating perimeter protection & traffic inspection." },
       { name: "Threat Detection Strategies", detail: "Concept model for identifying anomalies and categorizing alert severity." },
-      { name: "System Security Hardening", detail: "Practical checklist covering access control, validation & safe configuration." },
+      { name: "System Security Hardening", detail: "Practical checklist covering JWT access control, validation & safe configuration." },
       { name: "Live Monitoring HUD", detail: "High-contrast radar & live status log concept built for quick scanning." },
     ],
     highlights: [
       "Network defense mechanism simulation & monitoring concept",
       "Threat detection strategies & severity awareness breakdown",
-      "Focus on system security hardening and safer web practices",
+      "Focus on system security hardening, JWT & safer web practices",
     ],
-    tech: ["Network Defense", "Threat Detection", "Security Hardening", "Python", "FastAPI"],
+    tech: ["Network Defense", "Threat Detection", "JWT", "Python", "FastAPI"],
     stackBreakdown: [
       { label: "Security Focus", items: ["Network Defense", "Threat Detection", "Security Hardening"], accent: "emerald" },
-      { label: "Backend Concept", items: ["Python", "FastAPI", "RBAC"], accent: "violet" },
+      { label: "Backend & Auth", items: ["Python", "FastAPI", "JWT", "RBAC"], accent: "violet" },
     ],
     images: [
       {
@@ -561,7 +571,7 @@ export const PROJECTS: Project[] = [
     ],
     tech: ["React.js", "Python", "FastAPI", "REST APIs", "Google Gemini AI"],
     stackBreakdown: [
-      { label: "Frontend", items: ["React.js", "Tailwind CSS"], accent: "sky" },
+      { label: "Frontend", items: ["HTML5", "CSS3", "React.js", "Tailwind CSS"], accent: "sky" },
       { label: "Backend & AI", items: ["Python", "FastAPI", "Google Gemini AI"], accent: "emerald" },
     ],
     images: [],
@@ -598,7 +608,7 @@ export const PROJECTS: Project[] = [
     ],
     tech: ["React.js", "Redux Toolkit", "Tailwind CSS", "Vite"],
     stackBreakdown: [
-      { label: "Frontend", items: ["React.js", "Vite", "Tailwind CSS"], accent: "sky" },
+      { label: "Frontend", items: ["HTML5", "CSS3", "React.js", "Vite", "Tailwind CSS"], accent: "sky" },
       { label: "State", items: ["Redux Toolkit"], accent: "violet" },
     ],
     images: [],
@@ -611,31 +621,31 @@ export const PROJECTS: Project[] = [
     id: "fastapi-auth-rbac-kit",
     index: "07",
     title: "FastAPI Auth & RBAC Starter",
-    category: "Backend API · Security Kit",
+    category: "Backend API · JWT Security Kit",
     filterTag: "Cybersecurity",
     tagline:
-      "Reusable Python, FastAPI, SQLite & Google OAuth 2.0 authentication starter with role-based access control (RBAC).",
+      "Reusable Python, FastAPI, JWT, SQLite & Google OAuth 2.0 authentication starter with role-based access control (RBAC).",
     description:
-      "A modular backend foundation designed to speed up new Full Stack apps with clean REST routes, role permissions (Admin / Staff / User), and SQLite persistence.",
+      "A modular backend foundation designed to speed up new Full Stack apps with clean REST routes, JWT bearer tokens, role permissions (Admin / Staff / User), and SQLite persistence.",
     overview:
-      "Provides a structured FastAPI starter architecture covering login workflows, Google OAuth 2.0 integration concepts, RBAC route guards, and organized SQLite models.",
+      "Provides a structured FastAPI starter architecture covering login workflows, signed JWT bearer tokens, Google OAuth 2.0 integration concepts, RBAC route guards, and organized SQLite models.",
     problemSolved:
-      "Rebuilding auth and role checks for every new project wastes time and introduces mistakes. This starter establishes clean, repeatable backend patterns.",
-    myRole: "Backend Developer — Structured FastAPI routers, SQLite tables & RBAC access guards.",
+      "Rebuilding auth and role checks for every new project wastes time and introduces mistakes. This starter establishes clean, repeatable JWT & RBAC backend patterns.",
+    myRole: "Backend Developer — Structured FastAPI routers, JWT middleware, SQLite tables & RBAC access guards.",
     modules: [
+      { name: "JWT Token Auth", detail: "Signed stateless bearer token creation & route verification." },
       { name: "Google OAuth 2.0 Flow", detail: "Structured sign-in integration pattern for web clients." },
       { name: "RBAC Role Guards", detail: "Permission separation across Admin, Staff & standard users." },
       { name: "SQLite User Models", detail: "Clean relational table definitions and CRUD operations." },
-      { name: "OpenAPI / REST Docs", detail: "Auto-documented FastAPI endpoints for quick frontend pairing." },
     ],
     highlights: [
-      "Modular FastAPI + SQLite project layout",
+      "Modular FastAPI + JWT + SQLite project layout",
       "Role-based access control (RBAC) patterns",
       "Google OAuth 2.0 ready sign-in structure",
     ],
-    tech: ["Python", "FastAPI", "SQLite", "REST APIs", "Google OAuth 2.0"],
+    tech: ["Python", "FastAPI", "JWT", "SQLite", "REST APIs", "Google OAuth 2.0"],
     stackBreakdown: [
-      { label: "Backend & API", items: ["Python", "FastAPI", "REST APIs"], accent: "emerald" },
+      { label: "Backend & API", items: ["Python", "FastAPI", "REST APIs", "JWT"], accent: "emerald" },
       { label: "DB & Auth", items: ["SQLite", "Google OAuth 2.0", "RBAC"], accent: "violet" },
     ],
     images: [],
@@ -685,14 +695,14 @@ export const PROJECTS: Project[] = [
     id: "pulse-weather-dashboard",
     index: "09",
     title: "Pulse Weather & Info Hub",
-    category: "API Practice · Frontend App",
-    filterTag: "E-Commerce",
+    category: "API Practice · Web App",
+    filterTag: "Full Stack",
     tagline:
-      "Responsive dashboard consuming live REST APIs with Axios/Fetch, clean cards, city search, and Bootstrap/CSS layouts.",
+      "Responsive dashboard consuming live REST APIs with Axios/Fetch, clean cards, city search, and Bootstrap/CSS3 layouts.",
     description:
       "Built to sharpen asynchronous JavaScript, API error handling, loading skeletons, and responsive multi-card grid presentation across devices.",
     overview:
-      "A crisp API-driven dashboard displaying current weather conditions, forecast cards, search history, and responsive mobile-first layouts using clean JS and CSS.",
+      "A crisp API-driven dashboard displaying current weather conditions, forecast cards, search history, and responsive mobile-first layouts using clean JS and CSS3.",
     problemSolved:
       "Demonstrates practical async data fetching, loading states, graceful error banners, and clean card layout engineering.",
     myRole: "Web Developer — Built responsive dashboard grid, search flow & REST API consumer.",
@@ -722,35 +732,35 @@ export const PROJECTS: Project[] = [
     id: "portfolio-v2-showcase",
     index: "10",
     title: "Developer Portfolio v2",
-    category: "Personal Brand · Next.js App",
+    category: "Personal Brand · Next.js & SEO",
     filterTag: "Full Stack",
     tagline:
-      "This interactive dark-theme portfolio featuring Next.js App Router, Tailwind CSS, kinetic sliders, Command Palette & 3D cards.",
+      "This interactive dark-theme portfolio featuring Next.js App Router, Tailwind CSS, GSAP-inspired motion, SEO & Ask Bharat AI.",
     description:
-      "Engineered with custom CSS keyframes, 5-panel intro shutter reveal, live auto-typing code terminal, 3D tilt spotlight cards, slide-over project drawers, and Ctrl+K quick navigation.",
+      "Engineered with Next.js App Router, Tailwind CSS, 5-panel intro reveal, live auto-typing terminal, Ctrl+K Command Palette, Ask Bharat AI API route, sitemap/robots/JSON-LD SEO, and smooth mobile performance.",
     overview:
-      "A high-craft personal engineering showcase bringing together every part of my developer identity — Education, Frontend/Backend/Database skills, 10+ projects, interactive slides, and instant contact.",
+      "A high-craft personal engineering showcase bringing together every part of my developer identity — MCA from MDU Rohtak, Frontend/Backend/Database/SEO/Canva skills, 10+ projects, interactive slides, AI chat & instant contact.",
     problemSolved:
-      "Static PDF resumes don't show how a developer actually thinks about UI polish and interactivity. This portfolio turns my resume into a memorable live experience.",
-    myRole: "Full Stack Developer & Designer — Architected components, animations, sliders & responsive layouts.",
+      "Static PDF resumes don't show how a developer actually thinks about UI polish, SEO, and interactivity. This portfolio turns my resume into a fast, memorable live web experience.",
+    myRole: "Full Stack Developer & Designer — Architected components, animations, API route, SEO, Canva visuals & responsive layouts.",
     modules: [
       { name: "Kinetic Intro Slider", detail: "5-panel multi-color shutter reveal with staggered text slides." },
-      { name: "Command Palette (Ctrl+K)", detail: "Spotlight launcher to jump to sections or open any project." },
-      { name: "3D Tilt & Theme Switcher", detail: "Interactive spotlight cards & live color mood presets." },
-      { name: "Project Detail Drawer", detail: "Slide-over panel with inner media carousel & segmented tabs." },
+      { name: "Ask Bharat AI (/api/chat)", detail: "Gemini-powered assistant route with smart instant fallback." },
+      { name: "Free Technical SEO", detail: "Dynamic sitemap.xml, robots.txt, Open Graph & JSON-LD Person schema." },
+      { name: "Mobile-Tuned Performance", detail: "Adaptive lightweight background & blur tuning for zero phone lag." },
     ],
     highlights: [
-      "Next.js App Router + Tailwind CSS dark architecture",
-      "10+ projects with interactive drawers & sliders",
-      "Live auto-typing terminal, Ctrl+K palette & ambient canvas",
+      "Next.js App Router + Tailwind CSS + HTML5 + CSS3",
+      "Technical SEO (sitemap, robots, JSON-LD) & mobile optimization",
+      "10+ projects, Ctrl+K palette, API Lab & Ask Bharat AI",
     ],
-    tech: ["Next.js", "React.js", "Tailwind CSS", "HTML5", "CSS3", "JavaScript"],
+    tech: ["Next.js", "React.js", "Tailwind CSS", "HTML5", "CSS3", "GSAP", "SEO", "Canva"],
     stackBreakdown: [
-      { label: "Framework & UI", items: ["Next.js", "React.js", "Tailwind CSS"], accent: "sky" },
-      { label: "Motion & Craft", items: ["CSS Keyframes", "Canvas API", "3D Tilt"], accent: "violet" },
+      { label: "Frontend", items: ["Next.js", "React.js", "Tailwind CSS", "HTML5", "CSS3", "GSAP"], accent: "sky" },
+      { label: "SEO & AI", items: ["SEO", "JSON-LD", "Ask Bharat AI", "Canva"], accent: "violet" },
     ],
     images: [],
-    previewHost: "bharatkaushik.dev",
+    previewHost: "my-portfolio-sage-two-14.vercel.app",
     theme: "impact",
     githubUrl: "https://github.com/Bharatkaushik07",
     featured: false,

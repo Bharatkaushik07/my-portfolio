@@ -74,7 +74,7 @@ const WHY_HIRE_SLIDES = [
     badge: "Growth Mindset",
     title: "Fresher Energy, Disciplined Execution",
     detail:
-      "MCA Post Graduate (2024–2026) ready to contribute from day one, learn fast inside engineering teams, and communicate clearly in Hindi & English.",
+      "MCA from MDU Rohtak (2024–2026) ready to contribute from day one, learn fast inside engineering teams, and communicate clearly in Hindi & English.",
     gradient: "from-fuchsia-500/22 via-violet-500/10 to-transparent",
     badgeCls: "border-fuchsia-400/45 bg-fuchsia-500/15 text-fuchsia-200",
   },

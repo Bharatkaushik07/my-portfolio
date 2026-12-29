@@ -165,7 +165,7 @@ export function IntroCurtain({ replayKey = 0 }: { replayKey?: number }) {
           className="animate-kinetic-up mt-3.5 font-mono text-xs uppercase tracking-[0.24em] text-zinc-200 sm:text-sm"
           style={{ animationDelay: "1180ms" }}
         >
-          MCA Post Graduate · Aggarwal College (2024–2026)
+          MCA from MDU Rohtak (2024–2026)
         </p>
 
         {/* 5. Progress bar */}

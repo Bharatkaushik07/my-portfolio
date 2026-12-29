@@ -695,6 +695,26 @@ body {
   box-shadow: 0 0 14px rgba(56, 189, 248, 0.55);
 }
 
+/* Mobile GPU smoothing: lighten heavy continuous filters on small viewports */
+@media (max-width: 767px) {
+  .glow-card-border::before {
+    animation: none !important;
+  }
+  .animate-float-slow {
+    animation: none !important;
+  }
+  .animate-orbit-pulse {
+    display: none !important;
+  }
+  .skill-bar-shimmer::after {
+    animation: none !important;
+  }
+  .backdrop-blur-xl {
+    -webkit-backdrop-filter: blur(8px) !important;
+    backdrop-filter: blur(8px) !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-aurora-1,
   .animate-aurora-2,

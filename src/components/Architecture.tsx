@@ -26,7 +26,7 @@ const TIERS = [
     color: "text-sky-200 border-sky-400/45 bg-sky-500/20 shadow-[0_0_20px_rgba(56,189,248,0.3)]",
     cardStyle:
       "border-sky-400/35 hover:border-cyan-300/70 hover:shadow-[0_18px_48px_rgba(56,189,248,0.25)]",
-    items: ["HTML5 · CSS3 · JS (ES6+)", "React.js · Next.js · Vite", "Redux Toolkit · Router · Tailwind"],
+    items: ["HTML5 · CSS3 · JS (ES6+)", "React.js · Next.js · GSAP", "Redux Toolkit · Router · Tailwind"],
     pillClass: "border-sky-400/35 bg-sky-500/15 text-sky-100",
   },
   {
@@ -38,7 +38,7 @@ const TIERS = [
     color: "text-emerald-200 border-emerald-400/45 bg-emerald-500/20 shadow-[0_0_20px_rgba(16,185,129,0.3)]",
     cardStyle:
       "border-emerald-400/35 hover:border-emerald-300/70 hover:shadow-[0_18px_48px_rgba(16,185,129,0.25)]",
-    items: ["Python & FastAPI", "REST APIs & Axios", "Google OAuth 2.0 · Gemini AI"],
+    items: ["Python & FastAPI", "REST APIs · JWT · Axios", "Google OAuth 2.0 · Gemini AI"],
     pillClass: "border-emerald-400/35 bg-emerald-500/15 text-emerald-100",
   },
   {
@@ -50,7 +50,7 @@ const TIERS = [
     color: "text-violet-200 border-violet-400/45 bg-violet-500/20 shadow-[0_0_20px_rgba(168,85,247,0.3)]",
     cardStyle:
       "border-violet-400/35 hover:border-fuchsia-300/70 hover:shadow-[0_18px_48px_rgba(168,85,247,0.25)]",
-    items: ["SQLite Relational DB", "RBAC & Access Control", "Threat Defense & Git/GitHub"],
+    items: ["SQLite Relational DB", "RBAC & Access Control", "SEO · Canva · Git/GitHub"],
     pillClass: "border-violet-400/35 bg-violet-500/15 text-violet-100",
   },
 ];

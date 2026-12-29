@@ -4,7 +4,7 @@ import { GithubIcon, LinkedinIcon } from "@/components/Icons";
 
 export function Footer() {
   return (
-    <footer className="border-t border-white/[0.08] py-8">
+    <footer className="border-t border-white/[0.08] pb-24 pt-8 md:pb-24">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 sm:flex-row sm:px-8">
         <div className="text-center sm:text-left">
           <p className="text-sm font-medium text-zinc-300">
